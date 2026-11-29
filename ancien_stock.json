@@ -60,17 +60,19 @@
             "language": "OTHER",
             "priority_target": ""
         },
-        "https://www.ultrajeux.com/produit-33735-op18-the-dominance-of-god-0810199506708.html": {
+        "https://www.ultrajeux.com/produit-33735-op18-the-dominance-of-god-0810199506692.html": {
             "site": "UltraJeux",
             "name": "OP18 - The Dominance of God",
             "price": "19,90 €",
             "status": "AVAILABLE",
             "priority": -1,
-            "link": "https://www.ultrajeux.com/produit-33735-op18-the-dominance-of-god-0810199506708.html",
+            "link": "https://www.ultrajeux.com/produit-33735-op18-the-dominance-of-god-0810199506692.html",
             "image": "https://static.ultrajeux.com/images/produits/normal/33735.jpg?v=2",
             "category": "OTHER",
             "language": "OTHER",
-            "priority_target": ""
+            "priority_target": "",
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "UltraJeux"
         },
         "https://www.ultrajeux.com/produit-33734-op18-the-dominance-of-god-0810199503790.html": {
             "site": "UltraJeux",
