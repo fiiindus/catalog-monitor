@@ -3527,6 +3527,36 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1151211": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST20-005 Charlotte Linlin",
+            "price": "1,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1151211",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/promo/treasure_campaign/fr/st20-005.jpg",
+            "language": "VF",
+            "card_details": "Super Rare · OP-P · ST20 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
+        "https://www.parkage.com/fr/1151210": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST15-002 Edward Newgate",
+            "price": "1,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1151210",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/promo/treasure_campaign/fr/st15-002.jpg",
+            "language": "VF",
+            "card_details": "Super Rare · OP-P · ST15 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
         "https://www.parkage.com/fr/1142483": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP17-119 Loki",
