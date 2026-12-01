@@ -8079,6 +8079,24 @@
         }
     },
     "Playin": {
+        "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en": {
+            "site": "Playin",
+            "name": "Booster One Piece Tcg : La Domination de Dieu [OP-18] - EN",
+            "price": "9,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en",
+            "image": "https://media.play-in.com/media/medias/6af19865dd036895246809.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": -1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Playin"
+        },
         "https://www.play-in.com/fr/produit/685642/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-fr": {
             "site": "Playin",
             "name": "Double Pack Set One Piece Tcg : 13 La Domination de Dieu [OP-18] - FR",
@@ -8110,6 +8128,24 @@
             "category": "DOUBLE_PACK",
             "priority_target": "",
             "priority": 2
+        },
+        "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": {
+            "site": "Playin",
+            "name": "Display de 24 boosters One Piece Tcg : La Domination de Dieu [OP-18] - EN",
+            "price": "229,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en",
+            "image": "https://media.play-in.com/media/medias/6af1984aec162751629379.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 4,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Playin"
         },
         "https://www.play-in.com/fr/produit/617903/coffret-lot-de-decks-apprenez-ensemble-one-piece-tcg-fr": {
             "site": "Playin",
