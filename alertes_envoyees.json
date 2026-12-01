@@ -959,12 +959,6 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.parkage.com/fr/1134616": {
-    "fingerprint": "e768c3fb79bb61ec90c4fdca5df848fd13eb03fa51126ddf2bb9de7d8666f01e",
-    "name": "OP16-060 Sengoku",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
   "https://www.parkage.com/fr/1134769": {
     "fingerprint": "248129c8ec4b08f5a4938a321859714f0c926e90886661aeae6f672124d0ff00",
     "name": "OP16-001 Portgas D. Ace",
@@ -1046,12 +1040,6 @@
   "https://www.parkage.com/fr/1151131": {
     "fingerprint": "081934c2d176c1cd4643299e3d8ee162b0919ea3e59e7173256dc03c025b313c",
     "name": "OP18-100 Kalifa",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.parkage.com/fr/1151144": {
-    "fingerprint": "db5afa5feecd9c17dd72b231ee1c311a5f9250bf9892b22b8df90f6a1b9f0e46",
-    "name": "OP18-113 Rob Lucci",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
