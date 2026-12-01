@@ -2530,7 +2530,7 @@
             "site": "Parkage",
             "name": "One Piece Card Game Box - Heroines Special Set",
             "price": "104,00 €",
-            "status": "STORE_ONLY",
+            "status": "SOLD OUT",
             "link": "https://www.parkage.com/fr/1128120-one-piece-card-game-box-heroines-special-set",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/heroine_special_set.jpg",
             "language": "VF",
@@ -8102,9 +8102,7 @@
             "notify_when_referenced": false,
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 4,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Playin"
+            "priority": 4
         },
         "https://www.play-in.com/fr/produit/617903/coffret-lot-de-decks-apprenez-ensemble-one-piece-tcg-fr": {
             "site": "Playin",
