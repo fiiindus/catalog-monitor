@@ -2552,6 +2552,21 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1123151-double-pack-set-one-piece-card-game-dp-12-vol-12": {
+            "site": "Parkage",
+            "name": "Double Pack Set One Piece Card Game - DP-12 : Vol.12",
+            "price": "22,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1123151-double-pack-set-one-piece-card-game-dp-12-vol-12",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-17/dp12_fr_x1.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "DOUBLE_PACK",
+            "priority_target": "",
+            "priority": 4,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
+        },
         "https://www.parkage.com/fr/1123149-one-piece-card-game-double-pack-set-dp-12-vol-12": {
             "site": "Parkage",
             "name": "One Piece Card Game Double Pack Set - DP-12 : Vol.12",
@@ -2630,6 +2645,21 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1121400-one-piece-card-game-box-english-version-3rd-anniversary-set": {
+            "site": "Parkage",
+            "name": "One Piece Card Game Box - English Version 3rd Anniversary Set",
+            "price": "449,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1121400-one-piece-card-game-box-english-version-3rd-anniversary-set",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/137646_0.jpg",
+            "language": "EN",
+            "product_types": [],
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
+        },
         "https://www.parkage.com/fr/1123719-one-piece-card-game-box-premium-card-collection-best-selection-vol-6": {
             "site": "Parkage",
             "name": "One Piece Card Game Box - Premium Card Collection - Best Selection Vol.6",
@@ -2642,6 +2672,36 @@
             "category": "PROMO",
             "priority_target": "",
             "priority": 5
+        },
+        "https://www.parkage.com/fr/1120116-one-piece-card-game-box-ib-08-illustration-box-vol-8": {
+            "site": "Parkage",
+            "name": "One Piece Card Game Box - IB-08 : Illustration Box Vol.8",
+            "price": "40,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1120116-one-piece-card-game-box-ib-08-illustration-box-vol-8",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/illustration_box_vol_8_01.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
+        },
+        "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
+            "site": "Parkage",
+            "name": "One Piece Card Game Box - IB-07 : Illustration Box Vol.7",
+            "price": "40,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/illustration_box_vol_7_01.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
         },
         "https://www.parkage.com/fr/1116914-deck-pour-debutant-one-piece-card-game-st-36-jaune-eustass-captain-kidd": {
             "site": "Parkage",
@@ -2760,6 +2820,21 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1124069-one-piece-card-game-display-x24-booster-packs-opk-09-emperors-in-the-new-world": {
+            "site": "Parkage",
+            "name": "Boîte de 24 Boosters One Piece Card Game - OPK-09 : Les nouveaux empereurs",
+            "price": "99,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1124069-one-piece-card-game-display-x24-booster-packs-opk-09-emperors-in-the-new-world",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/coreen/opk_09.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 6,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
+        },
         "https://www.parkage.com/fr/1124065-one-piece-card-game-display-x24-booster-packs-opc-01-romance-dawn": {
             "site": "Parkage",
             "name": "Boîte de 24 Boosters One Piece Card Game - OPC-01 : Romance Dawn",
@@ -2772,6 +2847,21 @@
             "category": "DISPLAY",
             "priority_target": "",
             "priority": 6
+        },
+        "https://www.parkage.com/fr/1118302-one-piece-card-game-box-ac-01-admirable-collection-vol-1-vinsmoke-reiju": {
+            "site": "Parkage",
+            "name": "Coffret One Piece Card Game - AC-01 : Admirable Collection Vol.1 - Vinsmoke Reiju",
+            "price": "165,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1118302-one-piece-card-game-box-ac-01-admirable-collection-vol-1-vinsmoke-reiju",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/ac-01_01.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 5,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
         },
         "https://www.parkage.com/fr/1117531-deck-de-demarrage-one-piece-card-game-st-29-egg-head": {
             "site": "Parkage",

@@ -881,6 +881,24 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1118302-one-piece-card-game-box-ac-01-admirable-collection-vol-1-vinsmoke-reiju": {
+    "fingerprint": "94bf606c91359d4327b5676c9de2acee0609d1076d8421b93c04d6e8ed566e74",
+    "name": "Coffret One Piece Card Game - AC-01 : Admirable Collection Vol.1 - Vinsmoke Reiju",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
+    "fingerprint": "e31411e4be19810ae307a31ae4922b43a6a59c4d6c841a5c6c82216823f643e7",
+    "name": "One Piece Card Game Box - IB-07 : Illustration Box Vol.7",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1120116-one-piece-card-game-box-ib-08-illustration-box-vol-8": {
+    "fingerprint": "5e5072a76681094e8acb45415e0b0bccee6d84673ebe880b03f3a5e2b47f973a",
+    "name": "One Piece Card Game Box - IB-08 : Illustration Box Vol.8",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1120886": {
     "fingerprint": "e6b83ac4984e145170a08355bb7080e42ba292616b13303e7e9d4c0592235d0c",
     "name": "OP14-001 Trafalgar Law",
@@ -890,6 +908,12 @@
   "https://www.parkage.com/fr/1120887": {
     "fingerprint": "6b7df6efbd749cef3d111a1d72cbb7d7d97e45c1c2ef1179105907ed286536ff",
     "name": "OP14-020 Dracule Mihawk",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1121400-one-piece-card-game-box-english-version-3rd-anniversary-set": {
+    "fingerprint": "2607f17f6a8c1a6a8c096267e3b749b129a39ce357fcd7ad7ba0b0ee185b8d82",
+    "name": "One Piece Card Game Box - English Version 3rd Anniversary Set",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
@@ -923,9 +947,21 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1123151-double-pack-set-one-piece-card-game-dp-12-vol-12": {
+    "fingerprint": "a4333c90e4ca55f7b2e795d86f6e474f036d35837a7660ab61e7fc37e672ef99",
+    "name": "Double Pack Set One Piece Card Game - DP-12 : Vol.12",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1123719-one-piece-card-game-box-premium-card-collection-best-selection-vol-6": {
     "fingerprint": "751b6513181916969ac0a5f8bdd79befba2a9ddf2c261dcb6336109c801dc3f4",
     "name": "One Piece Card Game Box - Premium Card Collection - Best Selection Vol.6",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1124069-one-piece-card-game-display-x24-booster-packs-opk-09-emperors-in-the-new-world": {
+    "fingerprint": "b2e4d86a17fbe8979daaf72775b4dd85cdfdfaaec8ee1cea1c8c2ba86056475e",
+    "name": "Boîte de 24 Boosters One Piece Card Game - OPK-09 : Les nouveaux empereurs",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
