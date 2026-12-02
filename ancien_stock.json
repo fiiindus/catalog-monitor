@@ -2563,9 +2563,7 @@
             "product_types": [],
             "category": "DOUBLE_PACK",
             "priority_target": "",
-            "priority": 4,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 4
         },
         "https://www.parkage.com/fr/1123149-one-piece-card-game-double-pack-set-dp-12-vol-12": {
             "site": "Parkage",
@@ -2656,9 +2654,7 @@
             "product_types": [],
             "category": "PROMO",
             "priority_target": "",
-            "priority": 7,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 7
         },
         "https://www.parkage.com/fr/1123719-one-piece-card-game-box-premium-card-collection-best-selection-vol-6": {
             "site": "Parkage",
@@ -2684,9 +2680,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
             "site": "Parkage",
@@ -2699,9 +2693,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1116914-deck-pour-debutant-one-piece-card-game-st-36-jaune-eustass-captain-kidd": {
             "site": "Parkage",
@@ -2831,9 +2823,7 @@
             "product_types": [],
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 6,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 6
         },
         "https://www.parkage.com/fr/1124065-one-piece-card-game-display-x24-booster-packs-opc-01-romance-dawn": {
             "site": "Parkage",
@@ -2859,9 +2849,7 @@
             "product_types": [],
             "category": "PROMO",
             "priority_target": "",
-            "priority": 5,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 5
         },
         "https://www.parkage.com/fr/1117531-deck-de-demarrage-one-piece-card-game-st-29-egg-head": {
             "site": "Parkage",
@@ -8182,13 +8170,13 @@
             "site": "Playin",
             "name": "Display de 24 boosters One Piece Tcg : La Domination de Dieu [OP-18] - EN",
             "price": "229,90 €",
-            "status": "AVAILABLE",
+            "status": "STORE_ONLY",
             "availability": "",
             "link": "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en",
             "image": "https://media.play-in.com/media/medias/6af1984aec162751629379.jpg",
             "language": "OTHER",
             "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "delivery": "STORE_ONLY",
             "notify_when_referenced": false,
             "category": "DISPLAY",
             "priority_target": "",
