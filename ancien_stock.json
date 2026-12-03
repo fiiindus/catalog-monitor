@@ -8150,6 +8150,38 @@
             "priority_target": "",
             "priority": 2
         },
+        "https://www.play-in.com/fr/produit/685646/illustration-box-one-piece-tcg-vol-10-ib-10-en": {
+            "site": "Playin",
+            "name": "Illustration Box One Piece Tcg : Vol.10 [IB-10] - EN",
+            "price": "39,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685646/illustration-box-one-piece-tcg-vol-10-ib-10-en",
+            "image": "https://media.play-in.com/media/medias/6af1a4642568d377493970.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": -1
+        },
+        "https://www.play-in.com/fr/produit/685644/illustration-box-one-piece-tcg-vol-9-ib-09-en": {
+            "site": "Playin",
+            "name": "Illustration Box One Piece Tcg : Vol.9 [IB-09] - EN",
+            "price": "44,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685644/illustration-box-one-piece-tcg-vol-9-ib-09-en",
+            "image": "https://media.play-in.com/media/medias/6af1a27846bdb471260792.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": -1
+        },
         "https://www.play-in.com/fr/produit/685643/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-en": {
             "site": "Playin",
             "name": "Double Pack Set One Piece Tcg : 13 La Domination de Dieu [OP-18] - EN",
@@ -8165,22 +8197,6 @@
             "category": "DOUBLE_PACK",
             "priority_target": "",
             "priority": 2
-        },
-        "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": {
-            "site": "Playin",
-            "name": "Display de 24 boosters One Piece Tcg : La Domination de Dieu [OP-18] - EN",
-            "price": "229,90 €",
-            "status": "STORE_ONLY",
-            "availability": "",
-            "link": "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en",
-            "image": "https://media.play-in.com/media/medias/6af1984aec162751629379.jpg",
-            "language": "OTHER",
-            "source": "catalogue",
-            "delivery": "STORE_ONLY",
-            "notify_when_referenced": false,
-            "category": "DISPLAY",
-            "priority_target": "",
-            "priority": 4
         },
         "https://www.play-in.com/fr/produit/662633/deck-pour-debutant-one-piece-tcg-rouge-noir-sabo-st-35-fr": {
             "site": "Playin",
@@ -8293,42 +8309,6 @@
             "category": "STARTER",
             "priority_target": "",
             "priority": 1
-        },
-        "https://www.play-in.com/fr/produit/685646/illustration-box-one-piece-tcg-vol-10-ib-10-en": {
-            "site": "Playin",
-            "name": "Illustration Box One Piece Tcg : Vol.10 [IB-10] - EN",
-            "price": "39,90 €",
-            "status": "AVAILABLE",
-            "availability": "",
-            "link": "https://www.play-in.com/fr/produit/685646/illustration-box-one-piece-tcg-vol-10-ib-10-en",
-            "image": "https://media.play-in.com/media/medias/6af1a4642568d377493970.jpg",
-            "language": "OTHER",
-            "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
-            "notify_when_referenced": false,
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": -1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Playin"
-        },
-        "https://www.play-in.com/fr/produit/685644/illustration-box-one-piece-tcg-vol-9-ib-09-en": {
-            "site": "Playin",
-            "name": "Illustration Box One Piece Tcg : Vol.9 [IB-09] - EN",
-            "price": "44,90 €",
-            "status": "AVAILABLE",
-            "availability": "",
-            "link": "https://www.play-in.com/fr/produit/685644/illustration-box-one-piece-tcg-vol-9-ib-09-en",
-            "image": "https://media.play-in.com/media/medias/6af1a27846bdb471260792.jpg",
-            "language": "OTHER",
-            "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
-            "notify_when_referenced": false,
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": -1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Playin"
         }
     }
 }
