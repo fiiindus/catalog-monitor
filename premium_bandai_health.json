@@ -1,9 +1,7 @@
 {
-  "degraded_notified": true,
-  "errors": [
-    "TimeoutError"
-  ],
-  "last_attempt_at": "2026-12-03T02:17:16.193829+00:00",
-  "last_complete_at": "2026-12-03T02:16:15.290863+00:00",
+  "degraded_notified": false,
+  "errors": [],
+  "last_attempt_at": "2026-12-03T02:17:58.395878+00:00",
+  "last_complete_at": "2026-12-03T02:17:58.395878+00:00",
   "stale_notified": false
 }
