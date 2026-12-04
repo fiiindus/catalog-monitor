@@ -977,6 +977,18 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1130511-one-piece-card-game-extra-booster-pack-eb-05-heroines-edition-vol-2": {
+    "fingerprint": "3ef8af0688ed29c639477eea6b19b9b623acbe8c7ec614ec3cf7e81be4fc4666",
+    "name": "One Piece Card Game Extra Booster Pack - EB-05 : Heroines Edition Vol.2",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1130512-one-piece-card-game-display-x24-extra-booster-packs-eb-05-heroines-edition-vol-2": {
+    "fingerprint": "0cedf516f8df1373a310331910acd3451265f2a8940e7eb0ef6d5b785e04388c",
+    "name": "One Piece Card Game Display (x24 Extra Booster Packs) - EB-05 : Heroines Edition Vol.2",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1130713-one-piece-card-game-deck-sd-01-set-sail-deck-set": {
     "fingerprint": "c651d0ef8b09f94837ba8142a748b3e4dba9ad8aa3279128abd8ac8c5ee89e42",
     "name": "One Piece Card Game Deck - SD-01 : Set Sail Deck Set",
@@ -1304,12 +1316,6 @@
   "https://www.play-in.com/fr/produit/685643/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-en": {
     "fingerprint": "5e3059ebc58407cd634409d59255f1ca3bb79dd5292f167a38d701ca79e29f1c",
     "name": "Double Pack Set One Piece Tcg : 13 La Domination de Dieu [OP-18] - EN",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.play-in.com/fr/produit/685644/illustration-box-one-piece-tcg-vol-9-ib-09-en": {
-    "fingerprint": "7eb8fd42ca83ef56624dc7c473f7e68e95bd835afa89b055d386b78cb2f0d430",
-    "name": "Illustration Box One Piece Tcg : Vol.9 [IB-09] - EN",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
