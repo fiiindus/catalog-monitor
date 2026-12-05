@@ -3254,6 +3254,19 @@
             "priority_target": "",
             "priority": 6
         },
+        "https://www.parkage.com/fr/1112776": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP13-001 Monkey D. Luffy",
+            "price": "30,00 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1112776",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op13/fr/001a.jpg",
+            "language": "VF",
+            "card_details": "Leader alternatif · OP13 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
         "https://www.parkage.com/fr/1151174": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP18-079 Spandam",
@@ -3458,19 +3471,6 @@
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st29/fr/001a.jpg",
             "language": "VF",
             "card_details": "Leader alternatif · ST29 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.parkage.com/fr/1112776": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP13-001 Monkey D. Luffy",
-            "price": "30,00 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1112776",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op13/fr/001a.jpg",
-            "language": "VF",
-            "card_details": "Leader alternatif · OP13 · Near mint",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
