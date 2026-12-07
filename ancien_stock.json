@@ -3436,6 +3436,21 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1142510": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP17-020 Shanks",
+            "price": "18,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1142510",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/020a.jpg",
+            "language": "VF",
+            "card_details": "Leader alternatif · OP17 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
         "https://www.parkage.com/fr/1136382": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST13-002 Portgas.D.Ace",
@@ -3578,6 +3593,36 @@
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
+        },
+        "https://www.parkage.com/fr/1128579": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP15-001 Krieg",
+            "price": "12,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1128579",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op15/fr/001a.jpg",
+            "language": "VF",
+            "card_details": "Leader alternatif · OP15 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
+        "https://www.parkage.com/fr/1123633": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "EB03-001 Nefertari Vivi",
+            "price": "7,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1123633",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/eb03/fr/001a.jpg",
+            "language": "VF",
+            "card_details": "Leader alternatif · EB03 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
         },
         "https://www.parkage.com/fr/1122110": {
             "site": "Parkage — Cartes à l’unité",

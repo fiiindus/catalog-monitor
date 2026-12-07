@@ -983,6 +983,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1123633": {
+    "fingerprint": "cae93ea553bcf5d0b2a6c4f43cbc195b13b3fc2712365b8ad4265d7a0ccc7041",
+    "name": "EB03-001 Nefertari Vivi",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1123719-one-piece-card-game-box-premium-card-collection-best-selection-vol-6": {
     "fingerprint": "751b6513181916969ac0a5f8bdd79befba2a9ddf2c261dcb6336109c801dc3f4",
     "name": "One Piece Card Game Box - Premium Card Collection - Best Selection Vol.6",
@@ -998,6 +1004,12 @@
   "https://www.parkage.com/fr/1124644": {
     "fingerprint": "b1ed8df8f903b652bd3ef14cffa78de1e327b1df134fc548aa5b4cc1691681da",
     "name": "OP05-060 Monkey D. Luffy",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1128579": {
+    "fingerprint": "7ec6137c3fe3928e61fdc60538b97306118ebb28687cb830f729e0be03ac5b37",
+    "name": "OP15-001 Krieg",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
@@ -1058,6 +1070,12 @@
   "https://www.parkage.com/fr/1134774": {
     "fingerprint": "ea7eab7b781f7ff86a7359cee6744df33afa4abbaf9050b8be2c2e58710a46c1",
     "name": "OP16-080 Marshall D. Teach",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1142510": {
+    "fingerprint": "8c2dc827669a416e6697092f503a0348ffcc9fc2e653209b0958f6fecc6bd58d",
+    "name": "OP17-020 Shanks",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
