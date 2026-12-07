@@ -797,6 +797,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1081960-one-piece-card-game-box-ib-04-illustration-box-vol-4": {
+    "fingerprint": "ce48b23dd8abe54b40edfbd43151b9e36097a3dc89e55aa3cb17e1aed8277197",
+    "name": "One Piece Card Game Box - IB-04 : Illustration Box Vol.4",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://www.parkage.com/fr/1088436-one-piece-card-game-starter-deck-st-22-ace-newgate": {
     "fingerprint": "3b24df87ba06fed28102b5e44d108c32ef170004e6b91b485feec9bf535e3523",
     "name": "One Piece Card Game Starter Deck - ST-22 : Ace & Newgate",
@@ -1196,6 +1202,12 @@
   "https://www.parkage.com/fr/1152061-one-piece-card-game-starter-deck-st-36-yellow-eustass-captain-kid-damaged": {
     "fingerprint": "3efc6bd0002030bb8771b3e1caf67c5a6af171109ad55203fdd30bb31623d211",
     "name": "One Piece Card Game Starter Deck - ST-36 : Yellow - Eustass\"Captain\"Kid (Damaged)",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152065-one-piece-card-game-box-ib-02-illustration-box-vol-2": {
+    "fingerprint": "1ad6ece08c3b2b5693031f108398809864edef94f7dad0ad6ad52b86610cc234",
+    "name": "One Piece Card Game Box - IB-02 : Illustration Box Vol.2",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
