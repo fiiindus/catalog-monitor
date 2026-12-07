@@ -5113,6 +5113,21 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1058174": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP01-040 Kin'emon",
+            "price": "2,95 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1058174",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op01/pre_errata/op01-040_kinemon.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · OP01 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
         "https://www.parkage.com/fr/1002837": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST04-004 King",
@@ -5125,6 +5140,36 @@
             "category": "OTHER",
             "priority_target": "",
             "priority": 3
+        },
+        "https://www.parkage.com/fr/978124": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP01-025 Roronoa Zoro",
+            "price": "3,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/978124",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op01/025.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · OP01 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
+        "https://www.parkage.com/fr/978122": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP01-024 Monkey.D.Luffy",
+            "price": "1,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/978122",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op01/024.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · OP01 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
         }
     },
     "Philibert": {
