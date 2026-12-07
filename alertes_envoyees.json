@@ -743,6 +743,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1058204": {
+    "fingerprint": "a89d8611fb44375cc9f86b5511110e03017f1f28c406fe3f0e04c1c64cbad291",
+    "name": "OP01-096 King",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1069318-one-piece-card-game-starter-deck-st-23-red-shanks": {
     "fingerprint": "40439b29af61a6f2f977503cb7c49aac1059a77ca69f544a332ebb18fe49a091",
     "name": "One Piece Card Game Starter Deck - ST-23 : Red Shanks",
@@ -785,6 +791,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1081959-one-piece-card-game-box-ib-03-illustration-box-vol-3": {
+    "fingerprint": "c7b485099120885246babf411b50679943489a08fcf4335304632113c25cc86c",
+    "name": "One Piece Card Game Box - IB-03 : Illustration Box Vol.3",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1088436-one-piece-card-game-starter-deck-st-22-ace-newgate": {
     "fingerprint": "3b24df87ba06fed28102b5e44d108c32ef170004e6b91b485feec9bf535e3523",
     "name": "One Piece Card Game Starter Deck - ST-22 : Ace & Newgate",
@@ -818,6 +830,18 @@
   "https://www.parkage.com/fr/1099032-one-piece-card-game-starter-deck-st-29-egghead": {
     "fingerprint": "693f507537f7c3206dc6bed54b63bf011e9ddb961c12250781862ca7751e3eda",
     "name": "One Piece Card Game Starter Deck - ST-29 : EggHead",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1099040-one-piece-card-game-box-ib-05-illustration-box-vol-5": {
+    "fingerprint": "b9e8146d486a3e8c0dda3aed72ba469776f49fc54c404bba3d0de9c938af3a9b",
+    "name": "One Piece Card Game Box - IB-05 : Illustration Box Vol.5",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1099041-one-piece-card-game-box-ib-06-illustration-box-vol-6": {
+    "fingerprint": "9ca8bc52a3eaf74ddc2efd8338a869a0a6bc4b2ca81a8a9b1526a22ff77eab63",
+    "name": "One Piece Card Game Box - IB-06 : Illustration Box Vol.6",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
@@ -1163,6 +1187,18 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1152060-one-piece-card-game-starter-deck-st-34-purple-charlotte-katakuri-damaged": {
+    "fingerprint": "baedea3281ef631d938cbf2aa2dd1185f00aa67c1a4f7bb68ece475f830bbc6f",
+    "name": "One Piece Card Game Starter Deck - ST-34 : Purple - Charlotte Katakuri (Damaged)",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152061-one-piece-card-game-starter-deck-st-36-yellow-eustass-captain-kid-damaged": {
+    "fingerprint": "3efc6bd0002030bb8771b3e1caf67c5a6af171109ad55203fdd30bb31623d211",
+    "name": "One Piece Card Game Starter Deck - ST-36 : Yellow - Eustass\"Captain\"Kid (Damaged)",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/978122": {
     "fingerprint": "d2a629424f2e371870613df739ed4db81724f592ee7dbd300722a3882e37fb19",
     "name": "OP01-024 Monkey.D.Luffy",
@@ -1175,9 +1211,45 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/978207": {
+    "fingerprint": "ef27dd3b33d340dcb8dcba5c5486ac5675d7e678e91fbe8d27d60e3ee28e4620",
+    "name": "OP01-094 Kaido",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/984666": {
+    "fingerprint": "46b94ef69dcbbdaaa73c9466b15dfe5bdaac0e9133885967c9a7c578ada2436a",
+    "name": "OP02-013 Portgas.D.Ace",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/984689": {
+    "fingerprint": "42f7900af6c8a89009f36f70fd35bd0ea14e85bfa89c28f9826a4a67f345f7a6",
+    "name": "OP02-030 Kouzuki Oden",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/984697": {
+    "fingerprint": "f2bb1a3750c3173abd434cee8d08e9be3934f2d380a9de24f04240c565e1c0f5",
+    "name": "OP02-036 Nami",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/984713": {
     "fingerprint": "9af6803015eae92aa5bb1fccbc231a854912cf18736d69db1437331564fc2b78",
     "name": "OP02-049 Emporio.Ivankov",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/984715": {
+    "fingerprint": "cb6c7475c8893d02533a90d1280fa4925bed2e0ee95f3e9a296a4b548fb2179b",
+    "name": "OP02-051 Emporio.Ivankov",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/984756": {
+    "fingerprint": "9ae4d24432e5fc4006578e5d5880ae389fd3d15faccf02c866d13c58133c9550",
+    "name": "OP02-085 Magellan",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
