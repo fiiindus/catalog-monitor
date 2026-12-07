@@ -2433,9 +2433,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1135545-one-piece-card-game-box-ib-10-illustration-box-vol-10": {
             "site": "Parkage",
@@ -3111,9 +3109,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1081959-one-piece-card-game-box-ib-03-illustration-box-vol-3": {
             "site": "Parkage",
