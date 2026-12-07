@@ -3384,6 +3384,19 @@
             "priority_target": "",
             "priority": 0
         },
+        "https://www.parkage.com/fr/1105952": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP11-041 Nami",
+            "price": "33,00 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1105952",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op11/fr/041a.jpg",
+            "language": "VF",
+            "card_details": "Leader alternatif · OP11 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
         "https://www.parkage.com/fr/1151174": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP18-079 Spandam",
@@ -3447,9 +3460,7 @@
             "card_details": "Leader alternatif · OP17 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1136382": {
             "site": "Parkage — Cartes à l’unité",
@@ -3605,9 +3616,7 @@
             "card_details": "Leader alternatif · OP15 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1123633": {
             "site": "Parkage — Cartes à l’unité",
@@ -3620,9 +3629,7 @@
             "card_details": "Leader alternatif · EB03 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1122110": {
             "site": "Parkage — Cartes à l’unité",
@@ -3724,19 +3731,6 @@
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op12/fr/020a.jpg",
             "language": "VF",
             "card_details": "Leader alternatif · OP12 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.parkage.com/fr/1105952": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP11-041 Nami",
-            "price": "33,00 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1105952",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op11/fr/041a.jpg",
-            "language": "VF",
-            "card_details": "Leader alternatif · OP11 · Near mint",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
@@ -8453,13 +8447,13 @@
             "site": "Playin",
             "name": "Double Pack Set One Piece Tcg : 13 La Domination de Dieu [OP-18] - FR",
             "price": "22,90 €",
-            "status": "AVAILABLE",
+            "status": "STORE_ONLY",
             "availability": "",
             "link": "https://www.play-in.com/fr/produit/685642/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-fr",
             "image": "https://media.play-in.com/media/medias/6af19dbdf0e4e764683412.jpg",
             "language": "OTHER",
             "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "delivery": "STORE_ONLY",
             "notify_when_referenced": false,
             "category": "DOUBLE_PACK",
             "priority_target": "",
@@ -8469,13 +8463,13 @@
             "site": "Playin",
             "name": "Double Pack Set One Piece Tcg : 13 La Domination de Dieu [OP-18] - EN",
             "price": "22,90 €",
-            "status": "AVAILABLE",
+            "status": "STORE_ONLY",
             "availability": "",
             "link": "https://www.play-in.com/fr/produit/685643/double-pack-set-one-piece-tcg-13-la-domination-de-dieu-op-18-en",
             "image": "https://media.play-in.com/media/medias/6af19f216611b441503837.jpg",
             "language": "OTHER",
             "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "delivery": "STORE_ONLY",
             "notify_when_referenced": false,
             "category": "DOUBLE_PACK",
             "priority_target": "",
@@ -8485,13 +8479,13 @@
             "site": "Playin",
             "name": "Deck pour débutant One Piece Tcg : Rouge/Noir Sabo [ST-35] - FR",
             "price": "24,90 €",
-            "status": "AVAILABLE",
+            "status": "STORE_ONLY",
             "availability": "",
             "link": "https://www.play-in.com/fr/produit/662633/deck-pour-debutant-one-piece-tcg-rouge-noir-sabo-st-35-fr",
             "image": "https://media.play-in.com/media/medias/6a6768d413486518602984.jpg",
             "language": "OTHER",
             "source": "catalogue",
-            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "delivery": "STORE_ONLY",
             "notify_when_referenced": false,
             "category": "STARTER",
             "priority_target": "",
