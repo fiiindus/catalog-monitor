@@ -2550,9 +2550,7 @@
             "product_types": [],
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 6,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 6
         },
         "https://www.parkage.com/fr/1132231-one-piece-card-game-booster-pack-op-18-the-dominance-of-god": {
             "site": "Parkage",
@@ -2565,9 +2563,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1130517-boite-de-24-extra-boosters-one-piece-card-game-eb-05-heroines-edition-vol-2": {
             "site": "Parkage",
