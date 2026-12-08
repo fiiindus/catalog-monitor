@@ -9,6 +9,15 @@ DEFAULT_MAXIMUM_START_JITTER_SECONDS = 8.0
 _RANDOM = random.SystemRandom()
 
 
+class AccesRestreint(RuntimeError):
+    """Le serveur demande au tracker d'arrêter ce scan."""
+
+
+def verifier_restriction(reponse):
+    if reponse.status_code in (401, 403, 429):
+        raise AccesRestreint(f"HTTP {reponse.status_code} : scan interrompu")
+
+
 def temporiser_demarrage(
     nom_boutique,
     minimum=DEFAULT_MINIMUM_START_JITTER_SECONDS,
