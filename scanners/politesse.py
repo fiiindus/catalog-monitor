@@ -1,3 +1,5 @@
+from email.utils import parsedate_to_datetime
+import math
 import os
 import random
 import time
@@ -13,8 +15,32 @@ class AccesRestreint(RuntimeError):
     """Le serveur demande au tracker d'arrêter ce scan."""
 
 
+    def __init__(self, message, reprise=None):
+        super().__init__(message)
+        self.reprise = reprise
+
+
 def verifier_restriction(reponse):
-    if reponse.status_code in (401, 403, 429):
+    if reponse.status_code == 429:
+        maintenant = math.ceil(time.time())
+        valeur = reponse.headers.get("Retry-After", "").strip()
+        try:
+            if valeur.isascii() and valeur.isdigit():
+                reprise = maintenant + int(valeur)
+            else:
+                date = parsedate_to_datetime(valeur)
+                if date.tzinfo is None:
+                    raise ValueError("date sans fuseau")
+                reprise = max(maintenant, math.ceil(date.timestamp()))
+            source = "Retry-After"
+        except (TypeError, ValueError, OverflowError, OSError):
+            reprise = maintenant + 3600
+            source = "délai local"
+        raise AccesRestreint(
+            f"HTTP 429 : scan suspendu jusqu’à {reprise} (Unix, {source})", reprise
+        )
+
+    if reponse.status_code in (401, 403):
         raise AccesRestreint(f"HTTP {reponse.status_code} : scan interrompu")
 
 

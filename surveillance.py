@@ -46,6 +46,10 @@ etat_alertes_envoyees = charger_alertes_envoyees()
 
 def scanner_boutique(boutique):
     nom = boutique["nom"]
+    panne = etat_pannes_precedent.get(nom, {})
+    reprise = panne.get("retry_at", 0)
+    if reprise > time.time():
+        raise AccesRestreint(panne["error"], reprise)
     temporiser_demarrage(nom)
     print(f"🔎 Scan : {nom}")
 
