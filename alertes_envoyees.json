@@ -911,18 +911,6 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
-    "fingerprint": "e31411e4be19810ae307a31ae4922b43a6a59c4d6c841a5c6c82216823f643e7",
-    "name": "One Piece Card Game Box - IB-07 : Illustration Box Vol.7",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.parkage.com/fr/1120116-one-piece-card-game-box-ib-08-illustration-box-vol-8": {
-    "fingerprint": "5e5072a76681094e8acb45415e0b0bccee6d84673ebe880b03f3a5e2b47f973a",
-    "name": "One Piece Card Game Box - IB-08 : Illustration Box Vol.8",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
   "https://www.parkage.com/fr/1120886": {
     "fingerprint": "e6b83ac4984e145170a08355bb7080e42ba292616b13303e7e9d4c0592235d0c",
     "name": "OP14-001 Trafalgar Law",
@@ -1010,18 +998,6 @@
   "https://www.parkage.com/fr/1130713-one-piece-card-game-deck-sd-01-set-sail-deck-set": {
     "fingerprint": "c651d0ef8b09f94837ba8142a748b3e4dba9ad8aa3279128abd8ac8c5ee89e42",
     "name": "One Piece Card Game Deck - SD-01 : Set Sail Deck Set",
-    "status": "AVAILABLE",
-    "type": "RETOUR EN STOCK"
-  },
-  "https://www.parkage.com/fr/1132231-one-piece-card-game-booster-pack-op-18-the-dominance-of-god": {
-    "fingerprint": "be17a1ae3233b514bbdf45cf553cd32acfaf0befd527200f962bab37e892e647",
-    "name": "One Piece Card Game Booster Pack - OP-18 : The dominance of God",
-    "status": "AVAILABLE",
-    "type": "RETOUR EN STOCK"
-  },
-  "https://www.parkage.com/fr/1132232-one-piece-card-game-display-x24-booster-packs-op-18-the-dominance-of-god": {
-    "fingerprint": "6693768723e68668a5d2a879dd3cb29cd3c4e5f5475f5a9b82da7567c258d219",
-    "name": "One Piece Card Game Display (x24 Booster Packs) - OP-18 : The dominance of God",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
