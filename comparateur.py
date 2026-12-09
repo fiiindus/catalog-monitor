@@ -203,6 +203,9 @@ def comparer(nouveau):
     for boutique, produits in nouveau.items():
         initialisation_boutique = boutique not in ancien
         ancien_boutique = ancien.get(boutique, {})
+        migration_royal = boutique == "Royal TCG" and not any(
+            p.get("royal_edition_version") == 2 for p in ancien_boutique.values()
+        )
         ancien_index = creer_index_liens(ancien_boutique)
         migration_ultrajeux = utilise_anciens_liens_ultrajeux(
             boutique,
@@ -234,6 +237,8 @@ def comparer(nouveau):
             )
 
             if ancien_produit is None:
+                if migration_royal and produit.get("royal_migration_status") == nouveau_status:
+                    continue
                 if migration_ultrajeux:
                     print(
                         "🧱 Référence ajoutée sans alerte :",
