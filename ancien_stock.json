@@ -8545,6 +8545,8 @@
     },
     "Royal TCG": {
         "https://www.royaltcg.shop/product-page/one-piece-display-peb01-avril-2027": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Display PEB01   Avril 2027",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-display-peb01-avril-2027",
@@ -8558,6 +8560,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-op19-come-in-world-usa": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display OP19 - Come in World - USA",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-op19-come-in-world-usa",
@@ -8571,6 +8575,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/one-piece-display-eb06-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Display EB06  - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-display-eb06-us",
@@ -8584,6 +8590,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st38": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece Starter Deck - ST38 - Baroque Works - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st38",
@@ -8596,7 +8604,69 @@
             "priority_target": "",
             "priority": 5
         },
+        "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st37": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "AVAILABLE",
+            "name": "One Piece Starter Deck - ST37 - Desert Princess and the pirates",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st37",
+            "language": "EN",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "22,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_5b838314b708439ab45213993248a758~mv2.png/v1/fill/w_64,h_101,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_5b838314b708439ab45213993248a758~mv2.png",
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 5
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-illustration-box-vol-9-sortie-décembre": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece -Illustration BOX Vol 9 - Stock Garanti",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-illustration-box-vol-9-sortie-décembre",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "35,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_b8eb157d9e25488e98f399ad4240f616~mv2.jpg/v1/fill/w_147,h_149,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_b8eb157d9e25488e98f399ad4240f616~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-illustration-box-vol-10-sortie-décembre": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece -Illustration BOX Vol 10 - Stock Garantie",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-illustration-box-vol-10-sortie-décembre",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "33,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_f5306f1dd32d42e39fe32c6e4e6bd286~mv2.jpg/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_f5306f1dd32d42e39fe32c6e4e6bd286~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-gift-collection-2026-héroïnes": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One piece - Gift Collection 2026 - Héroïnes - Stock Garanti",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-gift-collection-2026-héroïnes",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "84,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_aaf1bad4ae2645f2aa6f7523856686e0~mv2.jpg/v1/fill/w_121,h_121,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_aaf1bad4ae2645f2aa6f7523856686e0~mv2.jpg",
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7
+        },
         "https://www.royaltcg.shop/product-page/one-piece-dp13-double-set-pack-usa": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece DP13 - Double set pack USA",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-dp13-double-set-pack-usa",
@@ -8610,6 +8680,8 @@
             "priority": 3
         },
         "https://www.royaltcg.shop/product-page/one-piece-display-op18-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Display OP18 - The Dominance of God - Anglais - Stock Garanti",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-display-op18-us",
@@ -8623,6 +8695,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/one-piece-display-eb05-heroines-vol-2-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Display EB05 - Heroines Vol 2 -  Stock garantie - Envoi 30 octobre",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-display-eb05-heroines-vol-2-us",
@@ -8635,7 +8709,24 @@
             "priority_target": "",
             "priority": 8
         },
+        "https://www.royaltcg.shop/product-page/one-piece-heroines-spécial-set": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "AVAILABLE",
+            "name": "One Piece - Heroines Spécial Set",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-heroines-spécial-set",
+            "language": "EN",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "109,00 €",
+            "image": "https://static.wixstatic.com/media/c934d3_3e76278bd43b4bed8bbebe35bd7c4c00~mv2.jpg/v1/fill/w_147,h_151,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_3e76278bd43b4bed8bbebe35bd7c4c00~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://www.royaltcg.shop/product-page/one-piece-sd01-set-sail-deck-luffy-ace": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - SD01 Set Sail Deck- Luffy / Ace - 1x Booster OP17 US inclu",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-sd01-set-sail-deck-luffy-ace",
@@ -8649,6 +8740,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/copie-de-one-piece-dp12-double-set-pack-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece DP12 - Double set pack US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/copie-de-one-piece-dp12-double-set-pack-us",
@@ -8662,6 +8755,8 @@
             "priority": 3
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op17-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display One Piece - OP17 - US - Stock garanti",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op17-us",
@@ -8675,6 +8770,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/one-piece-dp11-double-set-pack-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece DP11 - Double set pack US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-dp11-double-set-pack-us",
@@ -8688,6 +8785,8 @@
             "priority": 3
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op16-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display One Piece - OP16 - US - Stock Garanti",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op16-us",
@@ -8701,6 +8800,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/ultra-starter-deck-st30-luffy-ace-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST30 - Ace / Luffy",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/ultra-starter-deck-st30-luffy-ace-us",
@@ -8713,7 +8814,24 @@
             "priority_target": "",
             "priority": 5
         },
+        "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st36-sabo": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece - Starter Deck - ST36 - Sabo",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st36-sabo",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "19,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_8b88c90003964bc5aea9321af4732011~mv2.png/v1/fill/w_179,h_410,al_c,q_85,blur_3,enc_avif,quality_auto/c934d3_8b88c90003964bc5aea9321af4732011~mv2.png",
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 5
+        },
         "https://www.royaltcg.shop/product-page/starter-deck-st35-kid-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST35 -Kid",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st35-kid-us",
@@ -8727,6 +8845,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/starter-deck-st34-katakuri-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST34 -Katakuri",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st34-katakuri-us",
@@ -8740,6 +8860,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/starter-deck-st33-kuzan-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST33 -Kuzan",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st33-kuzan-us",
@@ -8753,6 +8875,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/starter-deck-st32-zorro-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST32 - Zoro",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st32-zorro-us",
@@ -8766,6 +8890,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/starter-deck-yamato-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece - Starter Deck - ST31 - Luffy",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-yamato-us",
@@ -8778,7 +8904,54 @@
             "priority_target": "",
             "priority": 5
         },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-08": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Illustration Box [IB-08]",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-08",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "32,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_eb444deeeb0f4dbfb38a85e9f7d608d9~mv2.png/v1/fill/w_96,h_102,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_eb444deeeb0f4dbfb38a85e9f7d608d9~mv2.png",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-07": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Illustration Box [IB-07]",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-07",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "32,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_49967e6a1a8b403fa25892c02a72c063~mv2.png/v1/fill/w_102,h_100,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_49967e6a1a8b403fa25892c02a72c063~mv2.png",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-premium-card-collection-vol-6": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "AVAILABLE",
+            "name": "One Piece - Premium Card Collection - Vol 6",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-premium-card-collection-vol-6",
+            "language": "EN",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "44,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_e57b21856a3246dc975f6b0471b4871f~mv2.png/v1/fill/w_51,h_71,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_e57b21856a3246dc975f6b0471b4871f~mv2.png",
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7
+        },
         "https://www.royaltcg.shop/product-page/one-piece-dp10-double-set-pack-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece DP10 - Double set pack US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-dp10-double-set-pack-us",
@@ -8792,6 +8965,8 @@
             "priority": 3
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op15-skyward-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display One Piece - OP15-EB04 - ADVENTURE ON KAMI'S ISLAND - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op15-skyward-us",
@@ -8805,6 +8980,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-eb03-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display One Piece - EB03 - Heroines - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-eb03-us",
@@ -8818,6 +8995,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op14-the-azure-sea-s-seven-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE - OP14 - The Azure sea's seven  -US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op14-the-azure-sea-s-seven-us",
@@ -8831,6 +9010,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/starter-deck-st29-egghead-yellow-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece Starter Deck ST29 - Egghead Yellow - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st29-egghead-yellow-us",
@@ -8844,6 +9025,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/one-piece-dp09-double-set-pack-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece DP09 - Double set pack US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-dp09-double-set-pack-us",
@@ -8856,7 +9039,39 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-05": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Illustration Box [IB-05]",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-illustration-box-ib-05",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "26,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_8913c020173b4a2fbb1bce4bc932922d~mv2.jpg/v1/fill/w_144,h_144,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_8913c020173b4a2fbb1bce4bc932922d~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/copie-de-one-piece-card-game-illustration-box-ib-06": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Illustration Box [IB-06]",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/copie-de-one-piece-card-game-illustration-box-ib-06",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "26,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_8854cd0b48e34e19929e0c38aa85723b~mv2.jpg/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_8854cd0b48e34e19929e0c38aa85723b~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://www.royaltcg.shop/product-page/display-one-piece-op13-carrying-on-his-will-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Display One Piece - OP13 - Carrying on his will - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op13-carrying-on-his-will-us",
@@ -8870,6 +9085,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/précommande-display-one-piece-op13-carrying-on-his-will-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Précommande Display One Piece - OP13 - Carrying on his will - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/précommande-display-one-piece-op13-carrying-on-his-will-us",
@@ -8883,6 +9100,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/starter-deck-st22-ace-et-edward-newgate-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "Starter Deck ST22 - Ace et Edward Newgate - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-st22-ace-et-edward-newgate-us",
@@ -8896,6 +9115,8 @@
             "priority": 5
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-prb02-us-the-best": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE - PRB02 - The Best  US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-prb02-us-the-best",
@@ -8909,6 +9130,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/starter-deck-lt01-apprendre-ensemble": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "One Piece Starter Deck LT01 - Learn Together - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/starter-deck-lt01-apprendre-ensemble",
@@ -8921,7 +9144,24 @@
             "priority_target": "",
             "priority": 5
         },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-seven-warlords-of-the-sea-binder-set": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Seven Warlords of the Sea Binder Set",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-seven-warlords-of-the-sea-binder-set",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "55,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_92c907a44d134befa134d8b1d69ed997~mv2.jpg/v1/fill/w_111,h_128,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_92c907a44d134befa134d8b1d69ed997~mv2.jpg",
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7
+        },
         "https://www.royaltcg.shop/product-page/display-one-piece-op09-emperor-in-the-new-world-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE - OP09 - Emperor in the new world -US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op09-emperor-in-the-new-world-us",
@@ -8934,7 +9174,69 @@
             "priority_target": "",
             "priority": 8
         },
+        "https://www.royaltcg.shop/product-page/illustration-box-vol-4-onepiece": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "Illustration Box Vol 4 - OnePiece",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/illustration-box-vol-4-onepiece",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "29,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_2c16cad56de145439e6b26d1550f6b6e~mv2.jpg/v1/fill/w_107,h_109,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_2c16cad56de145439e6b26d1550f6b6e~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/illustration-box-vol-3-onepiece": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "Illustration Box Vol 3 - OnePiece",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/illustration-box-vol-3-onepiece",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "29,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_53469842a42d41a3a89ae51d339a99d5~mv2.jpg/v1/fill/w_109,h_106,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_53469842a42d41a3a89ae51d339a99d5~mv2.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-premium-card-collection-vol5": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Premium Card Collection VOL5",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-premium-card-collection-vol5",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "35,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_73e05e7f512c4107b7a301c76564bfec~mv2.jpg/v1/fill/w_94,h_128,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_73e05e7f512c4107b7a301c76564bfec~mv2.jpg",
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7
+        },
+        "https://www.royaltcg.shop/product-page/one-piece-card-game-premium-card-collection-vol-4": {
+            "royal_edition_version": 2,
+            "royal_migration_status": "COMING_SOON",
+            "name": "One Piece Card Game Premium Card Collection VOL 4",
+            "site": "Royal TCG",
+            "link": "https://www.royaltcg.shop/product-page/one-piece-card-game-premium-card-collection-vol-4",
+            "language": "EN",
+            "status": "COMING_SOON",
+            "orderable": false,
+            "price": "35,90 €",
+            "image": "https://static.wixstatic.com/media/c934d3_3b6e085e0dfd49a08eab0ba9325aeaa2~mv2.jpg/v1/fill/w_95,h_136,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_3b6e085e0dfd49a08eab0ba9325aeaa2~mv2.jpg",
+            "category": "PROMO",
+            "priority_target": "",
+            "priority": 7
+        },
         "https://www.royaltcg.shop/product-page/display-one-piece-op-08-us-two-legends": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE - OP 08 - Two Legends - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op-08-us-two-legends",
@@ -8948,6 +9250,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op12-legacy-of-the-masters-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE OP12 - Legacy of the master - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op12-legacy-of-the-masters-us",
@@ -8961,6 +9265,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-one-piece-op10-royal-blood-us": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE OP10 - ROYAL BLOOD - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-one-piece-op10-royal-blood-us",
@@ -8974,6 +9280,8 @@
             "priority": 8
         },
         "https://www.royaltcg.shop/product-page/display-us-one-piece-op11-fist-of-divine-speed": {
+            "royal_edition_version": 2,
+            "royal_migration_status": null,
             "name": "DISPLAY ONE PIECE OP11 - Fist of Divine Speed - US",
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/display-us-one-piece-op11-fist-of-divine-speed",
