@@ -1,8 +1,9 @@
 {
   "Oupi": {
-    "error": "Oupi ne fournit pas son catalogue rendu au tracker"
+    "error": "HTTP 403 : scan interrompu"
   },
   "Philibert": {
-    "error": "Aucun produit One Piece Card Game surveillable détecté sur Philibert"
+    "error": "HTTP 429 : scan suspendu jusqu’à 1796855456 (Unix, délai local)",
+    "retry_at": 1796855456
   }
 }
