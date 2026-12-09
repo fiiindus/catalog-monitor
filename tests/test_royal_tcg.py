@@ -62,3 +62,52 @@ class RoyalTests(unittest.TestCase):
         b = BeautifulSoup('<button disabled aria-disabled="false">Ajouter au panier</button>', "lxml").button
         with self.assertRaises(ValueError):
             royal.statut(b, "")
+
+
+class RoyalEditionTests(unittest.TestCase):
+    def test_migration_through_tracker_and_later_activation(self):
+        from contextlib import chdir
+        from copy import deepcopy
+
+        html = FIXTURE.with_name("royal_editions.html").read_text()
+        rows = royal.extraire(BeautifulSoup(html, "lxml"), {})
+        self.assertEqual(len(rows), 5)
+        active = [v for v in rows.values() if v["orderable"]]
+        self.assertEqual(len(active), 4)
+        lt01 = next(v for v in active if "LT01" in v["name"])
+        previous = deepcopy(lt01)
+        previous.pop("royal_edition_version")
+        previous.pop("royal_migration_status")
+        opened = html.replace(' disabled=""', "").replace('aria-disabled="true"', 'aria-disabled="false"').replace(
+            'Bientot en précommande', 'Précommander'
+        )
+        with tempfile.TemporaryDirectory() as tmp, chdir(tmp), patch(
+            "boutiques.BOUTIQUES", [ROYAL]
+        ), patch("scanners.politesse.temporiser_demarrage"), patch(
+            "notifier.send_discord"
+        ) as discord, patch("notifier.send_technical_alert") as tech, patch.object(
+            royal, "confirmer_disponibilite", side_effect=lambda produit: produit["status"]
+        ):
+            Path("ancien_stock.json").write_text(json.dumps({"Royal TCG": {lt01["link"]: previous}}))
+            for passage, markup in enumerate((html, opened, opened)):
+                with patch.object(royal, "charger", return_value=BeautifulSoup(markup, "lxml")):
+                    runpy.run_module("surveillance", run_name="__main__")
+                self.assertEqual(discord.call_count, min(passage, 1))
+            self.assertEqual(len(discord.call_args.args[0]), 1)
+            self.assertEqual(discord.call_args.args[0][0]["status"], "PREORDER")
+            tech.assert_not_called()
+
+    def test_new_language_from_description_is_cached(self):
+        fixture = FIXTURE.with_name("royal_editions.html").read_text()
+        page = BeautifulSoup(fixture, "lxml")
+        card = next(c for c in page.select('[data-hook=product-item-root]') if "ST37" in c.text)
+        card.img["src"] = "https://static.wixstatic.com/media/new.jpg"
+        detail = BeautifulSoup('<script type="application/ld+json">{"@type":"Product",'
+                               '"description":"Nouveau Starter ST37 version anglaise Dispo décembre 2026"}'
+                               '</script>', "lxml")
+        cache = {}
+        with patch.object(royal, "charger", return_value=detail) as fetch:
+            for _ in range(2):
+                self.assertEqual(royal.edition(card, royal.BASE + "/product-page/st37", "Starter Deck ST37",
+                                               "one-piece-starter-deck-st37", cache), ("EN", None))
+            fetch.assert_called_once()

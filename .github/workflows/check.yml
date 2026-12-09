@@ -68,6 +68,7 @@ jobs:
           git add \
             ancien_stock.json \
             op17_missing.json \
+            royal_langues.json \
             boutiques_unavailable.json \
             catalogue_drop_state.json \
             alertes_envoyees.json
