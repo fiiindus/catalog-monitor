@@ -1,7 +1,7 @@
 {
   "degraded_notified": false,
   "errors": [],
-  "last_attempt_at": "2026-12-09T10:09:55.274159+00:00",
-  "last_complete_at": "2026-12-09T10:09:55.274159+00:00",
+  "last_attempt_at": "2026-12-09T10:12:49.199365+00:00",
+  "last_complete_at": "2026-12-09T10:12:49.199365+00:00",
   "stale_notified": false
 }
