@@ -6,6 +6,7 @@ from bs4 import BeautifulSoup
 
 from cible import CIBLE_PRIORITAIRE, est_cible_prioritaire
 from observabilite import noter_requete
+from scanners.politesse import AccesRestreint, verifier_restriction
 from scanners.politique import produit_autorise
 
 
@@ -274,6 +275,7 @@ def charger_page(url, autoriser_vide=False):
             },
             timeout=45,
         )
+        verifier_restriction(reponse)
         reponse.raise_for_status()
         html_page = reponse.text
 
@@ -305,6 +307,7 @@ def charger_page(url, autoriser_vide=False):
             },
             timeout=120,
         )
+        verifier_restriction(reponse)
         reponse.raise_for_status()
     except requests.RequestException as erreur:
         raise RuntimeError(
@@ -335,6 +338,8 @@ def ajouter_source_optionnelle(
     try:
         html_page = charger_page(url, autoriser_vide=autoriser_vide)
         supplementaires = extraire_produits(html_page, source=source)
+    except AccesRestreint:
+        raise
     except Exception as erreur:
         print(
             f"⚠️ Oupi : source complémentaire {source} indisponible : {erreur}"

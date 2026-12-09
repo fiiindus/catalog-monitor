@@ -64,6 +64,9 @@ def mettre_a_jour_pannes(boutiques, erreurs_finales, etat_precedent):
             nouvel_etat[nom] = {
                 "error": str(erreur),
             }
+            reprise = getattr(erreur, "reprise", None)
+            if reprise is not None:
+                nouvel_etat[nom]["retry_at"] = reprise
             if (
                 not etait_en_panne
                 and not boutique.get("suppress_technical_alert", False)

@@ -105,6 +105,65 @@ class SurveillanceRetryTests(unittest.TestCase):
         modules.update(scanners)
         return modules
 
+    def test_http_restrictions_preserve_both_catalogues(self):
+        from tempfile import TemporaryDirectory
+        import etat_technique
+        from unittest.mock import MagicMock
+        from requests import Response
+        from scanners import oupi, philibert
+
+        def response(status, html=""):
+            result = Response()
+            result.status_code = status
+            result._content = html.encode()
+            return result
+
+        calls = []
+        def get(url, **kwargs):
+            calls.append(url)
+            if url == oupi.CATALOGUE_URL:
+                return response(403)
+            if url == philibert.CATEGORY_URL_TEMPLATE.format(1):
+                return response(200, '<div class="product-card stock-block" data-pid="42"></div>')
+            if url == philibert.BASE_URL + "/fr/ajax/stock/42":
+                return response(429)
+            self.fail(f"Appel inattendu : {url}")
+
+        shops = [
+            {"nom": name, "scanner": name.lower()}
+            for name in ("Oupi", "Philibert")
+        ]
+        shops.append({"nom": "OK", "scanner": "ok"})
+        previous = {name: {"old": {"status": "AVAILABLE"}} for name in ("Philibert", "Oupi")}
+        saved = []
+        healthy = {"new": {"status": "AVAILABLE"}}
+        modules = self.construire_modules(
+            shops, {"scanners.ok": types.SimpleNamespace(scan=lambda: healthy)},
+            previous, [], saved, [], [],
+        )
+        playwright = MagicMock()
+        modules["etat_technique"] = etat_technique
+        with TemporaryDirectory() as tmp, patch.dict(sys.modules, modules), patch(
+            "requests.get", side_effect=get
+        ), patch("scanners.philibert.sync_playwright", return_value=playwright), patch(
+            "time.sleep"
+        ), patch.object(etat_technique, "FICHIER_PANNES", tmp + "/pannes.json"), patch.object(
+            etat_technique, "FICHIER_CHUTES", tmp + "/chutes.json"
+        ):
+            for instant in (1000, 4599, 4600):
+                with patch("time.time", return_value=instant):
+                    runpy.run_module("surveillance", run_name="__main__")
+                if instant < 4600:
+                    self.assertEqual(etat_technique.charger_pannes()["Philibert"]["retry_at"], 4600)
+                    self.assertEqual(calls.count(philibert.CATEGORY_URL_TEMPLATE.format(1)), 1)
+
+        self.assertCountEqual(calls, [
+            *([oupi.CATALOGUE_URL] * 3),
+            *([philibert.CATEGORY_URL_TEMPLATE.format(1), philibert.BASE_URL + "/fr/ajax/stock/42"] * 2),
+        ])
+        playwright.__enter__.return_value.chromium.launch.return_value.new_page.return_value.goto.assert_not_called()
+        self.assertEqual(saved, [{**previous, "OK": healthy}] * 3)
+
     def test_failed_store_is_retried_with_its_configuration(self):
         attempts = []
         link = "https://example.com/recovered"

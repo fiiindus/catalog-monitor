@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 from observabilite import noter_requete
+from scanners.politesse import verifier_restriction
 from scanners.politique import produit_autorise
 
 
@@ -363,6 +364,7 @@ def charger_page(page, url, autoriser_vide=False):
     noter_requete()
     try:
         reponse = requests.get(url, headers=HTTP_HEADERS, timeout=30)
+        verifier_restriction(reponse)
         reponse.raise_for_status()
         soup = BeautifulSoup(reponse.content, "lxml")
         identifiants = list(dict.fromkeys(
@@ -379,6 +381,7 @@ def charger_page(page, url, autoriser_vide=False):
                     headers=HTTP_HEADERS,
                     timeout=30,
                 )
+                verifier_restriction(reponse_stock)
                 reponse_stock.raise_for_status()
                 stocks = reponse_stock.json()["stocks"]
                 if not isinstance(stocks, dict):

@@ -32,7 +32,7 @@ from observabilite import (
     journaliser_echec,
     journaliser_reussite,
 )
-from scanners.politesse import temporiser_demarrage
+from scanners.politesse import AccesRestreint, temporiser_demarrage
 from suivi_op17 import analyser_disparitions, sauvegarder_etat
 
 
@@ -46,6 +46,10 @@ etat_alertes_envoyees = charger_alertes_envoyees()
 
 def scanner_boutique(boutique):
     nom = boutique["nom"]
+    panne = etat_pannes_precedent.get(nom, {})
+    reprise = panne.get("retry_at", 0)
+    if reprise > time.time():
+        raise AccesRestreint(panne["error"], reprise)
     temporiser_demarrage(nom)
     print(f"🔎 Scan : {nom}")
 
@@ -95,7 +99,7 @@ for boutique, premiere_erreur in erreurs:
     derniere_erreur = premiere_erreur
     nombre_tentatives = int(boutique.get("retry_attempts", 2))
 
-    if nombre_tentatives <= 0:
+    if isinstance(premiere_erreur, AccesRestreint) or nombre_tentatives <= 0:
         print(
             f"ℹ️ {nom} : aucune relance automatique "
             "pendant l'indisponibilité connue"
@@ -118,6 +122,9 @@ for boutique, premiere_erreur in erreurs:
             break
         except Exception as erreur:
             derniere_erreur = erreur
+            if isinstance(erreur, AccesRestreint):
+                erreurs_finales.append((boutique, erreur))
+                break
             print(f"⚠️ Nouvelle tentative échouée pour {nom} : {erreur}")
     else:
         erreurs_finales.append((boutique, derniere_erreur))
