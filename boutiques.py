@@ -82,7 +82,12 @@ _BOUTIQUES_CONFIG = [
             "Playin ne fournit pas son catalogue rendu au tracker",
             "Playin a renvoyé un catalogue vide ou non chargé",
         ),
-    }
+    },
+    {
+        "nom": "Royal TCG",
+        "url": "https://www.royaltcg.shop/onepiece",
+        "scanner": "royal_tcg",
+    },
 
 ]
 
