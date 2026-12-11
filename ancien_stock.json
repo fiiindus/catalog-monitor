@@ -2797,9 +2797,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
             "site": "Parkage",
@@ -2812,9 +2810,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1116914-deck-pour-debutant-one-piece-card-game-st-36-jaune-eustass-captain-kidd": {
             "site": "Parkage",
