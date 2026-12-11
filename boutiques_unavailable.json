@@ -5,5 +5,8 @@
   "Philibert": {
     "error": "HTTP 429 : scan suspendu jusqu’à 1796992257 (Unix, délai local)",
     "retry_at": 1796992257
+  },
+  "Playin": {
+    "error": "Playin a renvoyé un catalogue vide ou non chargé"
   }
 }
