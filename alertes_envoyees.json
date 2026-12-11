@@ -899,6 +899,18 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7": {
+    "fingerprint": "8a04b7c88d0dd8cd1cd0b46f380a65613609144a557d5a7544246a268feaddf4",
+    "name": "One Piece Card Game Box - IB-07 : Illustration Box Vol.7",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://www.parkage.com/fr/1120116-one-piece-card-game-box-ib-08-illustration-box-vol-8": {
+    "fingerprint": "352d3bf5a7cff434c6110c8728a617899dc24ac23d314ba0c7cabb1152f1f37e",
+    "name": "One Piece Card Game Box - IB-08 : Illustration Box Vol.8",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://www.parkage.com/fr/1120886": {
     "fingerprint": "e6b83ac4984e145170a08355bb7080e42ba292616b13303e7e9d4c0592235d0c",
     "name": "OP14-001 Trafalgar Law",
