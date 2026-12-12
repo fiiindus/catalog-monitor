@@ -3449,6 +3449,19 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1142369": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP17-005 Edward Newgate",
+            "price": "2,00 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1142369",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/005.jpg",
+            "language": "VF",
+            "card_details": "Super Rare · OP17 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
         "https://www.parkage.com/fr/1151174": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP18-079 Spandam",
@@ -3859,19 +3872,6 @@
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1142386",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/022.jpg",
-            "language": "VF",
-            "card_details": "Super Rare · OP17 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.parkage.com/fr/1142369": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP17-005 Edward Newgate",
-            "price": "2,00 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1142369",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/005.jpg",
             "language": "VF",
             "card_details": "Super Rare · OP17 · Near mint",
             "category": "OTHER",
