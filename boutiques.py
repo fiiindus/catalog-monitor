@@ -88,6 +88,14 @@ _BOUTIQUES_CONFIG = [
         "url": "https://www.royaltcg.shop/onepiece",
         "scanner": "royal_tcg",
     },
+    {
+        "nom": "BCD Jeux",
+        "url": "https://www.bcd-jeux.fr/511808-one-piece-tcg",
+        "scanner": "bcd_jeux",
+        "maximum_unknown_ratio": 1.0,
+        # Le statut de chaque référence est déjà contrôlé sur sa fiche.
+        "maximum_conditional_confirmations": 0,
+    },
 
 ]
 

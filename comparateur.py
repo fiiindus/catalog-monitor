@@ -222,7 +222,7 @@ def comparer(nouveau):
             if retrait_magasin_uniquement(produit):
                 continue
 
-            if initialisation_boutique and boutique == "Royal TCG":
+            if initialisation_boutique and boutique in {"Royal TCG", "BCD Jeux"}:
                 continue
 
             ancien_produit = ancien_boutique.get(lien)
