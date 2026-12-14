@@ -3475,6 +3475,19 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1118708": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP09-004 Shanks",
+            "price": "0,25 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1118708",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/prb02/jp/op09-004.jpg",
+            "language": "JP",
+            "card_details": "Super Rare · PRB02-JP · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 0
+        },
         "https://www.parkage.com/fr/1151174": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP18-079 Spandam",
@@ -4353,19 +4366,6 @@
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1118709",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/prb02/jp/op09-009.jpg",
-            "language": "JP",
-            "card_details": "Super Rare · PRB02-JP · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 0
-        },
-        "https://www.parkage.com/fr/1118708": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP09-004 Shanks",
-            "price": "0,25 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1118708",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/prb02/jp/op09-004.jpg",
             "language": "JP",
             "card_details": "Super Rare · PRB02-JP · Near mint",
             "category": "OTHER",
@@ -8691,9 +8691,7 @@
             "image": "https://static.wixstatic.com/media/c934d3_df301f9b13f144c39e4df1f249f9e3c4~mv2.jpg/v1/fill/w_147,h_184,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_df301f9b13f144c39e4df1f249f9e3c4~mv2.jpg",
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 8,
-            "type_alerte": "PRODUIT ANNONCÉ MAINTENANT DISPONIBLE",
-            "boutique": "Royal TCG"
+            "priority": 8
         },
         "https://www.royaltcg.shop/product-page/one-piece-heroines-spécial-set": {
             "royal_edition_version": 2,
