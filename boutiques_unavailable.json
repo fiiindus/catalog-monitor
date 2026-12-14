@@ -3,7 +3,7 @@
     "error": "HTTP 403 : scan interrompu"
   },
   "Philibert": {
-    "error": "HTTP 429 : scan suspendu jusqu’à 1797204667 (Unix, délai local)",
-    "retry_at": 1797204667
+    "error": "HTTP 429 : scan suspendu jusqu’à 1797210067 (Unix, délai local)",
+    "retry_at": 1797210067
   }
 }
