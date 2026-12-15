@@ -1,3 +1,4 @@
+import json
 import re
 import time
 
@@ -60,10 +61,20 @@ class PageIndisponible(ScanIncomplet):
     pass
 
 
+class PageMaintenance(PageIndisponible):
+    pass
+
+
+TITRE_MAINTENANCE = r"^MAINTENANCE\s*[|｜]\s*PREMIUM BANDAI$"
+
+
 def verifier_page_disponible(page):
     # The site serves its own error page with HTTP 200 on some runner requests.
     # Waiting for product elements cannot make that response a valid catalogue.
-    if str(page.title()).upper().startswith("PAGE NOT AVAILABLE"):
+    titre = str(page.title()).strip().upper()
+    if re.fullmatch(TITRE_MAINTENANCE, titre):
+        raise PageMaintenance("Premium Bandai affiche sa page de maintenance")
+    if titre.startswith("PAGE NOT AVAILABLE"):
         raise PageIndisponible("Premium Bandai renvoie Page indisponible")
 
 
@@ -102,7 +113,9 @@ def preparer_session(page):
 def attendre_produit_ou_erreur(page, selector):
     # The error can appear after DOMContentLoaded; race it against useful content.
     page.wait_for_function(
-        "selector => document.title.toUpperCase().startsWith('PAGE NOT AVAILABLE') || document.querySelector(selector)",
+        "selector => document.title.toUpperCase().startsWith('PAGE NOT AVAILABLE') || "
+        f"new RegExp({json.dumps(TITRE_MAINTENANCE)}, 'i').test(document.title.trim()) || "
+        "document.querySelector(selector)",
         arg=selector, timeout=PRODUCT_WAIT_TIMEOUT_MS)
     verifier_page_disponible(page)
 
@@ -371,6 +384,7 @@ def attendre_page_suivante(page, liens_precedents):
     html = page.content()
 
     while True:
+        verifier_page_disponible(page)
         liens_courants = extraire_liens_bruts(html)
 
         if liens_courants and liens_courants != liens_precedents:
