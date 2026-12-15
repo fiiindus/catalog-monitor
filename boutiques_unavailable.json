@@ -3,10 +3,7 @@
     "error": "HTTP 403 : scan interrompu"
   },
   "Philibert": {
-    "error": "HTTP 429 : scan suspendu jusqu’à 1797323282 (Unix, délai local)",
-    "retry_at": 1797323282
-  },
-  "Premium Bandai US": {
-    "error": "Page.wait_for_function: Timeout 30000ms exceeded."
+    "error": "HTTP 429 : scan suspendu jusqu’à 1797327452 (Unix, délai local)",
+    "retry_at": 1797327452
   }
 }
