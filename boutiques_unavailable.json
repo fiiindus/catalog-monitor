@@ -3,8 +3,8 @@
     "error": "HTTP 403 : scan interrompu"
   },
   "Philibert": {
-    "error": "HTTP 429 : scan suspendu jusqu’à 1797318068 (Unix, délai local)",
-    "retry_at": 1797318068
+    "error": "HTTP 429 : scan suspendu jusqu’à 1797323282 (Unix, délai local)",
+    "retry_at": 1797323282
   },
   "Premium Bandai US": {
     "error": "Aucun produit One Piece Card Game détecté sur Premium Bandai"
