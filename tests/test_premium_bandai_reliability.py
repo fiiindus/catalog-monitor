@@ -64,6 +64,24 @@ class ScannerReliabilityTests(unittest.TestCase):
         page.wait_for_selector.assert_not_called()
         page.wait_for_timeout.assert_not_called()
 
+    def test_maintenance_after_navigation_is_not_retried(self):
+        context, browser = self.browser_context()
+        page = browser.new_page.return_value
+        page.title.side_effect = ["PREMIUM BANDAI", "Loading", "MAINTENANCE｜PREMIUM BANDAI"]
+        with patch.object(pb, 'sync_playwright', return_value=context), \
+                patch.object(pb, 'URL_TEMPLATES', (pb.SOURCE_SERIE,)):
+            with self.assertRaisesRegex(RuntimeError, "Aucun produit"):
+                pb.scan_avec_diagnostic()
+        self.assertEqual(page.goto.call_count, 2)  # accueil puis source série
+        page.wait_for_selector.assert_not_called()
+
+    def test_maintenance_during_pagination_is_not_a_valid_empty_page(self):
+        page = Mock()
+        page.content.return_value = "<h1>Maintenance</h1>"
+        page.title.return_value = "MAINTENANCE｜PREMIUM BANDAI"
+        with self.assertRaises(pb.PageMaintenance):
+            pb.attendre_page_suivante(page, {LINK})
+
     def test_site_error_page_is_not_retried_or_treated_as_empty_catalogue(self):
         context, browser = self.browser_context()
         with patch.object(pb, 'sync_playwright', return_value=context), \
