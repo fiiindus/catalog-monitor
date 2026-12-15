@@ -1,9 +1,7 @@
 {
-  "degraded_notified": true,
-  "errors": [
-    "https://p-bandai.com/us/series/onepiece-series?offset={offset}&limit={limit}&sortType=NewArrival&_f_productStatuses=Waiting,On,End page 1: TimeoutError"
-  ],
-  "last_attempt_at": "2026-12-15T08:15:23.103134+00:00",
-  "last_complete_at": "2026-12-15T05:57:53.315165+00:00",
+  "degraded_notified": false,
+  "errors": [],
+  "last_attempt_at": "2026-12-15T08:17:51.031069+00:00",
+  "last_complete_at": "2026-12-15T08:17:51.031069+00:00",
   "stale_notified": false
 }
