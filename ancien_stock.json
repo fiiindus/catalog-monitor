@@ -8430,6 +8430,24 @@
         }
     },
     "Playin": {
+        "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en": {
+            "site": "Playin",
+            "name": "Booster One Piece Tcg : La Domination de Dieu [OP-18] - EN",
+            "price": "9,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685641/booster-one-piece-tcg-la-domination-de-dieu-op-18-en",
+            "image": "https://media.play-in.com/media/medias/6af19865dd036895246809.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": -1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Playin"
+        },
         "https://www.play-in.com/fr/produit/611687/deck-de-demarrage-one-piece-tcg-bleu-ace-newgate-st-22-fr": {
             "site": "Playin",
             "name": "Deck de démarrage One Piece Tcg : Bleu Ace & Newgate [ST-22] - FR",
@@ -8510,6 +8528,24 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en": {
+            "site": "Playin",
+            "name": "Display de 24 boosters One Piece Tcg : La Domination de Dieu [OP-18] - EN",
+            "price": "229,90 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://www.play-in.com/fr/produit/685640/display-de-24-boosters-one-piece-tcg-la-domination-de-dieu-op-18-en",
+            "image": "https://media.play-in.com/media/medias/6af1984aec162751629379.jpg",
+            "language": "OTHER",
+            "source": "catalogue",
+            "delivery": "SHIPPING_OR_ANNOUNCED",
+            "notify_when_referenced": false,
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 4,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Playin"
+        },
         "https://www.play-in.com/fr/produit/662631/deck-pour-debutant-one-piece-tcg-bleu-kuzan-st-33-fr": {
             "site": "Playin",
             "name": "Deck pour débutant One Piece Tcg : Bleu Kuzan [ST-33] - FR",
@@ -8582,7 +8618,7 @@
             "language": "EN",
             "status": "AVAILABLE",
             "orderable": true,
-            "price": "22,90 €",
+            "price": "19,90 €",
             "image": "https://static.wixstatic.com/media/c934d3_3fd3476597ff4504887fc88122091203~mv2.png/v1/fill/w_65,h_102,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_3fd3476597ff4504887fc88122091203~mv2.png",
             "category": "STARTER",
             "priority_target": "",
@@ -8597,7 +8633,7 @@
             "language": "EN",
             "status": "AVAILABLE",
             "orderable": true,
-            "price": "22,90 €",
+            "price": "19,90 €",
             "image": "https://static.wixstatic.com/media/c934d3_5b838314b708439ab45213993248a758~mv2.png/v1/fill/w_64,h_101,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_5b838314b708439ab45213993248a758~mv2.png",
             "category": "STARTER",
             "priority_target": "",
