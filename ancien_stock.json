@@ -9460,8 +9460,8 @@
             "site": "BCD Jeux",
             "link": "https://www.bcd-jeux.fr/one-piece-tcg/40601-one-piece-eb05-heroines-edition-vol-2-display-24-boosters-fr-4582770059168.html",
             "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
+            "status": "SOLD OUT",
+            "orderable": false,
             "price": "229,90 €",
             "image": "https://www.bcd-jeux.fr/94072-home_default/one-piece-eb05-heroines-edition-vol-2-display-24-boosters-fr.jpg",
             "category": "DISPLAY",
@@ -9520,19 +9520,6 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/35384-coffret-decouverte-one-piece-apprenez-ensemble-bandai-4582769913051.html": {
-            "name": "Coffret découverte One Piece : Apprenez Ensemble",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/35384-coffret-decouverte-one-piece-apprenez-ensemble-bandai-4582769913051.html",
-            "language": "VF",
-            "status": "SOLD OUT",
-            "orderable": false,
-            "price": "38,90 €",
-            "image": "https://www.bcd-jeux.fr/79899-home_default/coffret-decouverte-one-piece-apprenez-ensemble-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
         "https://www.bcd-jeux.fr/one-piece-tcg/41033-tcgone-piece-illustration-box-09-en-bandai-0810199506364.html": {
             "name": "TCGOne Piece : Illustration Box 09 EN",
             "site": "BCD Jeux",
@@ -9584,6 +9571,19 @@
             "category": "OTHER",
             "priority_target": "",
             "priority": 3
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/35384-coffret-decouverte-one-piece-apprenez-ensemble-bandai-4582769913051.html": {
+            "name": "Coffret découverte One Piece : Apprenez Ensemble",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/35384-coffret-decouverte-one-piece-apprenez-ensemble-bandai-4582769913051.html",
+            "language": "VF",
+            "status": "SOLD OUT",
+            "orderable": false,
+            "price": "38,90 €",
+            "image": "https://www.bcd-jeux.fr/79899-home_default/coffret-decouverte-one-piece-apprenez-ensemble-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/35009-one-piece-op10-royal-blood-booster-a-l-unite-en-0810059789272.html": {
             "name": "One Piece : OP10 Royal Blood booster à l'unité EN",
