@@ -9228,19 +9228,6 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41031-tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai-4570118318683.html": {
-            "name": "TCG One Piece : OP18 La Domination de Dieu Booster Double Pack x8 FR",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41031-tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai-4570118318683.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "169,90 €",
-            "image": "https://www.bcd-jeux.fr/95284-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai.jpg",
-            "category": "DOUBLE_PACK",
-            "priority_target": "",
-            "priority": 4
-        },
         "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-0810199503790.html": {
             "name": "TCG One Piece : OP18 The Dominance of God Display 24 Boosters EN",
             "site": "BCD Jeux",
@@ -9253,6 +9240,32 @@
             "category": "DISPLAY",
             "priority_target": "",
             "priority": 8
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html": {
+            "name": "TCG One Piece : OP18La Domination de Dieu Booster Double Pack à l'unité FR",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "19,50 €",
+            "image": "https://www.bcd-jeux.fr/95285-home_default/tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.jpg",
+            "category": "DOUBLE_PACK",
+            "priority_target": "",
+            "priority": 4
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/41031-tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai-4570118318683.html": {
+            "name": "TCG One Piece : OP18 La Domination de Dieu Booster Double Pack x8 FR",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41031-tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai-4570118318683.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "169,90 €",
+            "image": "https://www.bcd-jeux.fr/95284-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-double-pack-x8-fr-bandai.jpg",
+            "category": "DOUBLE_PACK",
+            "priority_target": "",
+            "priority": 4
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/39019-one-piece-op17-les-guerriers-les-plus-puissants-au-monde-display-24-boosters-fr-bandai-4582770058833.html": {
             "name": "One Piece : OP17 Les Guerriers les plus puissants au Monde - Display 24 boosters FR",
@@ -9267,28 +9280,15 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/39020-one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.html": {
-            "name": "One Piece : OP17 Les Guerriers les plus puissants au Monde - Booster à l'unité FR",
+        "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html": {
+            "name": "One Piece : TS03 Tin Pack vert foncé Set 03 Shanks",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/39020-one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html",
             "language": "VF",
             "status": "AVAILABLE",
             "orderable": true,
-            "price": "11,90 €",
-            "image": "https://www.bcd-jeux.fr/91359-home_default/one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html": {
-            "name": "TCG One Piece : OP18 La Domination de Dieu Booster à l'unité FR",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "9,90 €",
-            "image": "https://www.bcd-jeux.fr/95281-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.jpg",
+            "price": "69,90 €",
+            "image": "https://www.bcd-jeux.fr/94737-home_default/one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
@@ -9306,6 +9306,19 @@
             "priority_target": "",
             "priority": 6
         },
+        "https://www.bcd-jeux.fr/one-piece-tcg/34367-one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.html": {
+            "name": "One Piece : TS02 Tin Pack Set 02 Portgas D.Ace",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34367-one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "49,90 €",
+            "image": "https://www.bcd-jeux.fr/78351-home_default/one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
         "https://www.bcd-jeux.fr/one-piece-tcg/40604-one-piece-ts03-tin-pack-rouge-set-03-monkey-d-luffy-bandai.html": {
             "name": "One Piece : TS03 Tin Pack rouge Set 03 Monkey D.Luffy",
             "site": "BCD Jeux",
@@ -9315,32 +9328,6 @@
             "orderable": true,
             "price": "69,90 €",
             "image": "https://www.bcd-jeux.fr/94739-home_default/one-piece-ts03-tin-pack-rouge-set-03-monkey-d-luffy-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/40607-one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.html": {
-            "name": "One Piece : TS03 Tin Pack violet Set 03 Boa Hancock",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40607-one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "69,90 €",
-            "image": "https://www.bcd-jeux.fr/94736-home_default/one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html": {
-            "name": "One Piece : TS03 Tin Pack vert foncé Set 03 Shanks",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "69,90 €",
-            "image": "https://www.bcd-jeux.fr/94737-home_default/one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
@@ -9358,32 +9345,6 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html": {
-            "name": "TCG One Piece : OP18La Domination de Dieu Booster Double Pack à l'unité FR",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "19,50 €",
-            "image": "https://www.bcd-jeux.fr/95285-home_default/tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.jpg",
-            "category": "DOUBLE_PACK",
-            "priority_target": "",
-            "priority": 4
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/40605-one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.html": {
-            "name": "One Piece : TS03 Tin Pack vert clair Set 03 Shanks",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40605-one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "69,90 €",
-            "image": "https://www.bcd-jeux.fr/94738-home_default/one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
         "https://www.bcd-jeux.fr/one-piece-tcg/40608-one-piece-ts03-tin-pack-rose-set-03-boa-hancock-bandai.html": {
             "name": "One Piece : TS03 Tin Pack rose Set 03 Boa Hancock",
             "site": "BCD Jeux",
@@ -9393,6 +9354,45 @@
             "orderable": true,
             "price": "69,90 €",
             "image": "https://www.bcd-jeux.fr/94735-home_default/one-piece-ts03-tin-pack-rose-set-03-boa-hancock-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/39020-one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.html": {
+            "name": "One Piece : OP17 Les Guerriers les plus puissants au Monde - Booster à l'unité FR",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/39020-one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "11,90 €",
+            "image": "https://www.bcd-jeux.fr/91359-home_default/one-piece-op17-les-guerriers-les-plus-puissants-au-monde-booster-a-l-unite-fr-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/40603-one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai-4582770066807.html": {
+            "name": "One Piece : TS03 Tin Pack jaune Set 03 Monkey D.Luffy",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40603-one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai-4582770066807.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "69,90 €",
+            "image": "https://www.bcd-jeux.fr/94740-home_default/one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html": {
+            "name": "TCG One Piece : OP18 La Domination de Dieu Booster à l'unité FR",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "9,90 €",
+            "image": "https://www.bcd-jeux.fr/95281-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
@@ -9409,6 +9409,58 @@
             "category": "STARTER",
             "priority_target": "",
             "priority": 3
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html": {
+            "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Display (24)",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "279,90 €",
+            "image": "https://www.bcd-jeux.fr/78324-home_default/one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai.jpg",
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 6
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html": {
+            "name": "One Piece : TS02 Tin Pack Set 02 Sabo",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "49,90 €",
+            "image": "https://www.bcd-jeux.fr/78350-home_default/one-piece-ts02-tin-pack-set-02-sabo-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/40607-one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.html": {
+            "name": "One Piece : TS03 Tin Pack violet Set 03 Boa Hancock",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40607-one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "69,90 €",
+            "image": "https://www.bcd-jeux.fr/94736-home_default/one-piece-ts03-tin-pack-violet-set-03-boa-hancock-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/40605-one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.html": {
+            "name": "One Piece : TS03 Tin Pack vert clair Set 03 Shanks",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40605-one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "69,90 €",
+            "image": "https://www.bcd-jeux.fr/94738-home_default/one-piece-ts03-tin-pack-vert-clair-set-03-shanks-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/34499-one-piece-op14-les-7-de-la-mer-d-azur-booster-double-pack-x-8-bandai.html": {
             "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Double Pack x 8",
@@ -9428,65 +9480,28 @@
             "site": "BCD Jeux",
             "link": "https://www.bcd-jeux.fr/one-piece-tcg/40601-one-piece-eb05-heroines-edition-vol-2-display-24-boosters-fr-4582770059168.html",
             "language": "VF",
-            "status": "SOLD OUT",
-            "orderable": false,
+            "status": "AVAILABLE",
+            "orderable": true,
             "price": "229,90 €",
             "image": "https://www.bcd-jeux.fr/94072-home_default/one-piece-eb05-heroines-edition-vol-2-display-24-boosters-fr.jpg",
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 6
+            "priority": 6,
+            "type_alerte": "RETOUR EN STOCK",
+            "boutique": "BCD Jeux"
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/34367-one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.html": {
-            "name": "One Piece : TS02 Tin Pack Set 02 Portgas D.Ace",
+        "https://www.bcd-jeux.fr/one-piece-tcg/41026-tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.html": {
+            "name": "TCG One Piece : OP18 The Dominance of God Booster à l'unité EN",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34367-one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "49,90 €",
-            "image": "https://www.bcd-jeux.fr/78351-home_default/one-piece-ts02-tin-pack-set-02-portgas-d-ace-bandai.jpg",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41026-tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.html",
+            "language": "EN",
+            "status": "SOLD OUT",
+            "orderable": false,
+            "price": "5,90 €",
+            "image": "https://www.bcd-jeux.fr/95278-home_default/tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/40603-one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai-4582770066807.html": {
-            "name": "One Piece : TS03 Tin Pack jaune Set 03 Monkey D.Luffy",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40603-one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai-4582770066807.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "69,90 €",
-            "image": "https://www.bcd-jeux.fr/94740-home_default/one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html": {
-            "name": "One Piece : TS02 Tin Pack Set 02 Sabo",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "49,90 €",
-            "image": "https://www.bcd-jeux.fr/78350-home_default/one-piece-ts02-tin-pack-set-02-sabo-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html": {
-            "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Display (24)",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "279,90 €",
-            "image": "https://www.bcd-jeux.fr/78324-home_default/one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai.jpg",
-            "category": "DISPLAY",
-            "priority_target": "",
-            "priority": 6
+            "priority": 3
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/41033-tcgone-piece-illustration-box-09-en-bandai-0810199506364.html": {
             "name": "TCGOne Piece : Illustration Box 09 EN",
@@ -9514,28 +9529,15 @@
             "priority_target": "",
             "priority": 3
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/40602-one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.html": {
-            "name": "One Piece : EB05 Heroïnes Edition Vol. 2 Booster à l'unité FR",
+        "https://www.bcd-jeux.fr/one-piece-tcg/35009-one-piece-op10-royal-blood-booster-a-l-unite-en-0810059789272.html": {
+            "name": "One Piece : OP10 Royal Blood booster à l'unité EN",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40602-one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.html",
-            "language": "VF",
-            "status": "SOLD OUT",
-            "orderable": false,
-            "price": "9,90 €",
-            "image": "https://www.bcd-jeux.fr/94741-home_default/one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41026-tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.html": {
-            "name": "TCG One Piece : OP18 The Dominance of God Booster à l'unité EN",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41026-tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/35009-one-piece-op10-royal-blood-booster-a-l-unite-en-0810059789272.html",
             "language": "EN",
             "status": "SOLD OUT",
             "orderable": false,
-            "price": "5,90 €",
-            "image": "https://www.bcd-jeux.fr/95278-home_default/tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.jpg",
+            "price": "5,50 €",
+            "image": "https://www.bcd-jeux.fr/79641-home_default/one-piece-op10-royal-blood-booster-a-l-unite-en.jpg",
             "category": "OTHER",
             "priority_target": "",
             "priority": 3
@@ -9553,18 +9555,18 @@
             "priority_target": "",
             "priority": 1
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/35009-one-piece-op10-royal-blood-booster-a-l-unite-en-0810059789272.html": {
-            "name": "One Piece : OP10 Royal Blood booster à l'unité EN",
+        "https://www.bcd-jeux.fr/one-piece-tcg/40602-one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.html": {
+            "name": "One Piece : EB05 Heroïnes Edition Vol. 2 Booster à l'unité FR",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/35009-one-piece-op10-royal-blood-booster-a-l-unite-en-0810059789272.html",
-            "language": "EN",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/40602-one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.html",
+            "language": "VF",
             "status": "SOLD OUT",
             "orderable": false,
-            "price": "5,50 €",
-            "image": "https://www.bcd-jeux.fr/79641-home_default/one-piece-op10-royal-blood-booster-a-l-unite-en.jpg",
+            "price": "9,90 €",
+            "image": "https://www.bcd-jeux.fr/94741-home_default/one-piece-eb05-heroines-edition-vol-2-booster-a-l-unite-fr.jpg",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3
+            "priority": 1
         }
     }
 }
