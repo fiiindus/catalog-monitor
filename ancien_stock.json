@@ -9486,9 +9486,7 @@
             "image": "https://www.bcd-jeux.fr/94072-home_default/one-piece-eb05-heroines-edition-vol-2-display-24-boosters-fr.jpg",
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 6,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "BCD Jeux"
+            "priority": 6
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/41026-tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.html": {
             "name": "TCG One Piece : OP18 The Dominance of God Booster à l'unité EN",
