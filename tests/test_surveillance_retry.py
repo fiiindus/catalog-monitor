@@ -105,12 +105,12 @@ class SurveillanceRetryTests(unittest.TestCase):
         modules.update(scanners)
         return modules
 
-    def test_http_restrictions_preserve_both_catalogues(self):
+    def test_http_restrictions_preserve_catalogues(self):
         from tempfile import TemporaryDirectory
         import etat_technique
         from unittest.mock import MagicMock
         from requests import Response
-        from scanners import oupi, philibert
+        from scanners import oupi, philibert, playin
 
         def response(status, html=""):
             result = Response()
@@ -121,7 +121,7 @@ class SurveillanceRetryTests(unittest.TestCase):
         calls = []
         def get(url, **kwargs):
             calls.append(url)
-            if url == oupi.CATALOGUE_URL:
+            if url in (oupi.CATALOGUE_URL, playin.CATALOGUE_URL):
                 return response(403)
             if url == philibert.CATEGORY_URL_TEMPLATE.format(1):
                 return response(200, '<div class="product-card stock-block" data-pid="42"></div>')
@@ -131,10 +131,10 @@ class SurveillanceRetryTests(unittest.TestCase):
 
         shops = [
             {"nom": name, "scanner": name.lower()}
-            for name in ("Oupi", "Philibert")
+            for name in ("Oupi", "Philibert", "Playin")
         ]
         shops.append({"nom": "OK", "scanner": "ok"})
-        previous = {name: {"old": {"status": "AVAILABLE"}} for name in ("Philibert", "Oupi")}
+        previous = {name: {"old": {"status": "AVAILABLE"}} for name in ("Philibert", "Oupi", "Playin")}
         saved = []
         healthy = {"new": {"status": "AVAILABLE"}}
         modules = self.construire_modules(
@@ -159,6 +159,7 @@ class SurveillanceRetryTests(unittest.TestCase):
 
         self.assertCountEqual(calls, [
             *([oupi.CATALOGUE_URL] * 3),
+            *([playin.CATALOGUE_URL] * 3),
             *([philibert.CATEGORY_URL_TEMPLATE.format(1), philibert.BASE_URL + "/fr/ajax/stock/42"] * 2),
         ])
         playwright.__enter__.return_value.chromium.launch.return_value.new_page.return_value.goto.assert_not_called()

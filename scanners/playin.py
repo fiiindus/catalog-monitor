@@ -10,12 +10,12 @@ from bs4 import BeautifulSoup
 from cible import CIBLE_PRIORITAIRE, est_cible_prioritaire
 from observabilite import noter_requete
 from scanners.next_flight import extraire_chunks_flight
+from scanners.politesse import verifier_restriction
 from scanners.politique import produit_autorise
 
 
 BASE_URL = "https://www.play-in.com"
 CATALOGUE_URL = "https://www.play-in.com/fr/gamme/24/one-piece/catalogue"
-READER_PREFIX = "https://r.jina.ai/"
 MAX_PAGES = 10
 CATALOGUE_PAGE_SIZE = 48
 
@@ -356,6 +356,18 @@ def extraire_disponibilite_detail(html_page, identifiant):
     return ""
 
 
+def lire_page_officielle(url):
+    noter_requete()
+    reponse = requests.get(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; onepiece-stock-tracker/1.0)"},
+        timeout=45,
+    )
+    verifier_restriction(reponse)
+    reponse.raise_for_status()
+    return reponse.text
+
+
 def enrichir_op17(produits):
     """Alias historique : enrichit la cible prioritaire configurée."""
     for produit in produits.values():
@@ -370,17 +382,7 @@ def enrichir_op17(produits):
             continue
 
         try:
-            noter_requete()
-            reponse = requests.get(
-                READER_PREFIX + produit["link"],
-                headers={
-                    "X-Respond-With": "html",
-                    "X-Timeout": "60",
-                    "X-No-Cache": "true",
-                },
-                timeout=120,
-            )
-            reponse.raise_for_status()
+            html_page = lire_page_officielle(produit["link"])
         except requests.RequestException as erreur:
             print(
                 f"⚠️ Playin : date {CIBLE_PRIORITAIRE} indisponible pour",
@@ -391,7 +393,7 @@ def enrichir_op17(produits):
             continue
 
         disponibilite = extraire_disponibilite_detail(
-            reponse.text,
+            html_page,
             int(correspondance.group(1)),
         )
         if disponibilite:
@@ -469,42 +471,7 @@ def extraire_nombre_pages_resultats(html_page):
 
 
 def charger_page(url):
-    erreur_directe = None
-    try:
-        noter_requete()
-        reponse = requests.get(
-            url,
-            headers={"User-Agent": "Mozilla/5.0 (compatible; onepiece-stock-tracker/1.0)"},
-            timeout=45,
-        )
-        reponse.raise_for_status()
-        html_page = reponse.text
-        if "self.__next_f.push" in html_page and extraire_produits_serveur(html_page):
-            return html_page
-    except requests.RequestException as erreur:
-        erreur_directe = erreur
-
-    print(
-        "⚠️ Playin : accès direct indisponible, utilisation du lecteur de secours",
-        erreur_directe or "page incomplète",
-    )
-
-    try:
-        noter_requete()
-        reponse = requests.get(
-            READER_PREFIX + url,
-            headers={
-                "X-Respond-With": "html",
-                "X-Timeout": "60",
-                "X-No-Cache": "true",
-            },
-            timeout=120,
-        )
-        reponse.raise_for_status()
-    except requests.RequestException as erreur:
-        raise RuntimeError("Playin ne fournit pas son catalogue rendu au tracker") from erreur
-
-    html_page = reponse.text
+    html_page = lire_page_officielle(url)
     if "self.__next_f.push" not in html_page or not extraire_produits_serveur(html_page):
         raise RuntimeError("Playin a renvoyé un catalogue vide ou non chargé")
     return html_page
