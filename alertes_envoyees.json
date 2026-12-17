@@ -1577,28 +1577,16 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.ultrajeux.com/produit-33831-st37-the-desert-princess-and-the-pirates-0810199503882.html": {
-    "fingerprint": "56e9e2d3b9d1e72c40da19bb7983ae66feef8d2e87209beddb5a3bed39a88c98",
-    "name": "ST37 : The Desert Princess and the Pirates",
-    "status": "COMING_SOON",
-    "type": "NOUVEAU PRODUIT RÉFÉRENCÉ"
-  },
-  "https://www.ultrajeux.com/produit-33832-st38-baroque-works-0810199503912.html": {
-    "fingerprint": "63c0d5e062653b2a24a8bb51f3f35cccb26d89326590118a94c11ca9ac978d7f",
-    "name": "ST38 : Baroque Works",
-    "status": "COMING_SOON",
-    "type": "NOUVEAU PRODUIT RÉFÉRENCÉ"
-  },
   "https://www.ultrajeux.com/produit-33833-st37-les-pirates-et-la-princesse-du-desert-4582770079036.html": {
-    "fingerprint": "de43c9413f9d6d4d3bc429fdb631bc5cebfbf655c168a7a3ba89dac0fd0ae89d",
+    "fingerprint": "f6aed69b21750aed0918d6dc7c55d0473618dc7ae7e2ca66911d636bafbb32c7",
     "name": "ST37 : Les Pirates et la Princesse du Désert",
-    "status": "PREORDER",
-    "type": "NOUVELLE PRÉCOMMANDE"
+    "status": "AVAILABLE",
+    "type": "PRÉCOMMANDE MAINTENANT DISPONIBLE"
   },
   "https://www.ultrajeux.com/produit-33834-st38-baroque-works-4582770079067.html": {
-    "fingerprint": "a25fd7f1012cb3f676e34c5a9541d22721657ad744bdcdf6316907e845fec852",
+    "fingerprint": "c6e31ca473c96cd3edd88934223aa8d9bcf4a3a42522d0fd2d5c354f1a1754bf",
     "name": "ST38 : Baroque Works",
-    "status": "PREORDER",
-    "type": "NOUVELLE PRÉCOMMANDE"
+    "status": "AVAILABLE",
+    "type": "PRÉCOMMANDE MAINTENANT DISPONIBLE"
   }
 }
