@@ -971,6 +971,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1128579": {
+    "fingerprint": "22aaec1a0800a3ae2ee23c7d2575233a5800ea286871f1bca05e907512e6b2be",
+    "name": "OP15-001 Krieg",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://www.parkage.com/fr/1128580": {
     "fingerprint": "b4af9dd8258dfd0f0b80c65694b69539ac0c22dcc7a03243d1eef7692de1aa93",
     "name": "OP15-002 Lucy",
