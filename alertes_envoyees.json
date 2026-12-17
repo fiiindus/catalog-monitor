@@ -851,6 +851,12 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1107099-deck-de-demarrage-one-piece-card-game-st-22-ace-et-newgate": {
+    "fingerprint": "53a9757dd29c30158be0173526331261cc763fb3896f96f8d1c2158fce180e15",
+    "name": "Deck de Démarrage One Piece Card Game - ST-22 : Ace et Newgate",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1108078": {
     "fingerprint": "877eb9324dcd2027f8b04fd5c3f095769ee797af9e2f806ed3f1cf403f3aa2e4",
     "name": "OP12-040 Kuzan",
@@ -884,6 +890,12 @@
   "https://www.parkage.com/fr/1112955": {
     "fingerprint": "472289934ad4aa72ae720e3b4d1099cac9ae91752c403ef867f2c344d2e2ea78",
     "name": "OP13-001 Monkey.D.Luffy",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1116910-deck-pour-debutant-one-piece-card-game-st-32-vert-roronoa-zoro": {
+    "fingerprint": "693efc05d8850e4978358fe23556c4c59309d00bf458850b2fa182fbfe532b87",
+    "name": "Deck pour débutant One Piece Card Game - ST-32 : Vert - Roronoa Zoro",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
