@@ -2487,10 +2487,23 @@
             "priority_target": "",
             "priority": 5
         },
+        "https://www.parkage.com/fr/1132244-lot-de-8-double-pack-set-one-piece-card-game-dp-13-vol-13": {
+            "site": "Parkage",
+            "name": "Lot de 8 Double Pack Set One Piece Card Game - DP-13 : Vol.13",
+            "price": "155,00 €",
+            "status": "STORE_ONLY",
+            "link": "https://www.parkage.com/fr/1132244-lot-de-8-double-pack-set-one-piece-card-game-dp-13-vol-13",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/dp_fr_x8.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "DOUBLE_PACK",
+            "priority_target": "",
+            "priority": 4
+        },
         "https://www.parkage.com/fr/1132243-double-pack-set-one-piece-card-game-dp-13-vol-13": {
             "site": "Parkage",
             "name": "Double Pack Set One Piece Card Game - DP-13 : Vol.13",
-            "price": "22,90 €",
+            "price": "19,90 €",
             "status": "STORE_ONLY",
             "link": "https://www.parkage.com/fr/1132243-double-pack-set-one-piece-card-game-dp-13-vol-13",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/dp_fr_x1.jpg",
@@ -2500,10 +2513,23 @@
             "priority_target": "",
             "priority": 4
         },
+        "https://www.parkage.com/fr/1132242-lot-of-8-one-piece-card-game-double-pack-set-dp-13-vol-13": {
+            "site": "Parkage",
+            "name": "Lot of 8 One Piece Card Game Double Pack Set - DP-13 : Vol.13",
+            "price": "169,90 €",
+            "status": "STORE_ONLY",
+            "link": "https://www.parkage.com/fr/1132242-lot-of-8-one-piece-card-game-double-pack-set-dp-13-vol-13",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/dp_en_x8.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "DOUBLE_PACK",
+            "priority_target": "",
+            "priority": 4
+        },
         "https://www.parkage.com/fr/1132241-one-piece-card-game-double-pack-set-dp-13-vol-13": {
             "site": "Parkage",
             "name": "One Piece Card Game Double Pack Set - DP-13 : Vol.13",
-            "price": "24,90 €",
+            "price": "22,50 €",
             "status": "STORE_ONLY",
             "link": "https://www.parkage.com/fr/1132241-one-piece-card-game-double-pack-set-dp-13-vol-13",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/dp_en_x1.jpg",
@@ -2539,10 +2565,25 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1132233-lot-of-3-one-piece-card-game-displays-x24-booster-packs-op-18-the-dominance-of-god": {
+            "site": "Parkage",
+            "name": "Lot of 3 One Piece Card Game Displays (x24 Booster Packs) - OP-18 : The dominance of God",
+            "price": "455,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1132233-lot-of-3-one-piece-card-game-displays-x24-booster-packs-op-18-the-dominance-of-god",
+            "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/box_en_x3.jpg",
+            "language": "VF",
+            "product_types": [],
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 6,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage"
+        },
         "https://www.parkage.com/fr/1132232-one-piece-card-game-display-x24-booster-packs-op-18-the-dominance-of-god": {
             "site": "Parkage",
             "name": "One Piece Card Game Display (x24 Booster Packs) - OP-18 : The dominance of God",
-            "price": "179,00 €",
+            "price": "159,00 €",
             "status": "STORE_ONLY",
             "link": "https://www.parkage.com/fr/1132232-one-piece-card-game-display-x24-booster-packs-op-18-the-dominance-of-god",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/box_en_x1.jpg",
@@ -2555,7 +2596,7 @@
         "https://www.parkage.com/fr/1132231-one-piece-card-game-booster-pack-op-18-the-dominance-of-god": {
             "site": "Parkage",
             "name": "One Piece Card Game Booster Pack - OP-18 : The dominance of God",
-            "price": "7,50 €",
+            "price": "7,00 €",
             "status": "STORE_ONLY",
             "link": "https://www.parkage.com/fr/1132231-one-piece-card-game-booster-pack-op-18-the-dominance-of-god",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/op-18/booster_en.jpg",
