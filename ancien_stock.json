@@ -3706,6 +3706,21 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1152528": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST38-001 Mr.0(Crocodile)",
+            "price": "75,00 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1152528",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st38/en/001a.jpg",
+            "language": "EN",
+            "card_details": "Leader alternatif · ST38 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
         "https://www.parkage.com/fr/1152494": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST37-001 Monkey D. Luffy",
@@ -3730,9 +3745,7 @@
             "card_details": "Leader alternatif · ST37 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1151174": {
             "site": "Parkage — Cartes à l’unité",
@@ -4111,6 +4124,36 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1152518": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST38-008 Mr.0(Crocodile)",
+            "price": "3,95 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1152518",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st38/en/008.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · ST38 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
+        "https://www.parkage.com/fr/1152513": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST38-003 Ms. All Sunday",
+            "price": "3,50 €",
+            "status": "AVAILABLE",
+            "link": "https://www.parkage.com/fr/1152513",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st38/en/003.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · ST38 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "Parkage — Cartes à l’unité"
+        },
         "https://www.parkage.com/fr/1152489": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST37-013 Nefertari Vivi et Kaloo",
@@ -4148,9 +4191,7 @@
             "card_details": "Super Rare · ST37 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1152449": {
             "site": "Parkage — Cartes à l’unité",
@@ -4163,9 +4204,7 @@
             "card_details": "Super Rare · ST37 · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1151237": {
             "site": "Parkage — Cartes à l’unité",
@@ -9691,8 +9730,8 @@
             "site": "BCD Jeux",
             "link": "https://www.bcd-jeux.fr/one-piece-tcg/41029-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-x8-en-bandai-0810199503868.html",
             "language": "EN",
-            "status": "AVAILABLE",
-            "orderable": true,
+            "status": "SOLD OUT",
+            "orderable": false,
             "price": "154,90 €",
             "image": "https://www.bcd-jeux.fr/95282-home_default/tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-x8-en-bandai.jpg",
             "category": "DOUBLE_PACK",

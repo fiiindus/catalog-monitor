@@ -1223,6 +1223,24 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1152513": {
+    "fingerprint": "b3e92a01045a7bd725598b4902f42f8e0c0adc55c23457bed6c9dd15caff84d3",
+    "name": "ST38-003 Ms. All Sunday",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152518": {
+    "fingerprint": "e61c0153fad026691e676b584e1cd59e88a65c02601583ddd810fa2b8e2c7fa6",
+    "name": "ST38-008 Mr.0(Crocodile)",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152528": {
+    "fingerprint": "0f3562d6ba52c5975f07b0cc3360cd04156c55d11b08d67faa96f905ea2fe262",
+    "name": "ST38-001 Mr.0(Crocodile)",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1152547": {
     "fingerprint": "641da493edceb28a45f6f8104e59c5a16a1785a11b84d1ae2904903e1767c5f6",
     "name": "ST38-003 Miss Allsunday",
