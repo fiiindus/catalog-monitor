@@ -2495,9 +2495,7 @@
             "product_types": [],
             "category": "STARTER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1135682-deck-de-demarrage-one-piece-card-game-st-37-les-pirates-et-la-princesse-du-desert": {
             "site": "Parkage",
@@ -2510,9 +2508,7 @@
             "product_types": [],
             "category": "STARTER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1135681-one-piece-card-game-starter-deck-st-38-baroque-works": {
             "site": "Parkage",
