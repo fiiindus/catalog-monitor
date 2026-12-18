@@ -965,12 +965,6 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.parkage.com/fr/1128579": {
-    "fingerprint": "22aaec1a0800a3ae2ee23c7d2575233a5800ea286871f1bca05e907512e6b2be",
-    "name": "OP15-001 Krieg",
-    "status": "AVAILABLE",
-    "type": "RETOUR EN STOCK"
-  },
   "https://www.parkage.com/fr/1128580": {
     "fingerprint": "b4af9dd8258dfd0f0b80c65694b69539ac0c22dcc7a03243d1eef7692de1aa93",
     "name": "OP15-002 Lucy",
@@ -1042,6 +1036,12 @@
     "name": "OP16-080 Marshall D. Teach",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1142369": {
+    "fingerprint": "0b85a43fe8b5e69dad90632316e917c934b1c46b8d5b7234b333dab7d7ed69b1",
+    "name": "OP17-005 Edward Newgate",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
   },
   "https://www.parkage.com/fr/1142510": {
     "fingerprint": "8c2dc827669a416e6697092f503a0348ffcc9fc2e653209b0958f6fecc6bd58d",
