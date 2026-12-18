@@ -3693,6 +3693,32 @@
             "priority_target": "",
             "priority": 1
         },
+        "https://www.parkage.com/fr/1142386": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP17-022 Shanks",
+            "price": "2,50 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1142386",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/022.jpg",
+            "language": "VF",
+            "card_details": "Super Rare · OP17 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.parkage.com/fr/1142369": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP17-005 Edward Newgate",
+            "price": "0,80 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1142369",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/005.jpg",
+            "language": "VF",
+            "card_details": "Super Rare · OP17 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
         "https://www.parkage.com/fr/1152562": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST38-001 Mr 0(Crocodile)",
@@ -4209,32 +4235,6 @@
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/119.jpg",
             "language": "VF",
             "card_details": "Secret Rare · OP17 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.parkage.com/fr/1142386": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP17-022 Shanks",
-            "price": "2,50 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1142386",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/022.jpg",
-            "language": "VF",
-            "card_details": "Super Rare · OP17 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
-        "https://www.parkage.com/fr/1142369": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP17-005 Edward Newgate",
-            "price": "0,80 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1142369",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op17/fr/005.jpg",
-            "language": "VF",
-            "card_details": "Super Rare · OP17 · Near mint",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
