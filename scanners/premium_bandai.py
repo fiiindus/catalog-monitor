@@ -3,6 +3,7 @@ import re
 import time
 
 from bs4 import BeautifulSoup
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
@@ -101,11 +102,17 @@ def preparer_session(page):
     l'accueil laisse le site établir ses cookies puis autorise les mêmes URL.
     """
     noter_requete()
-    page.goto(HOME_URL, wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_function(
-        "() => Boolean(document.title)",
-        timeout=SESSION_WARMUP_TIMEOUT_MS,
-    )
+    response = page.goto(HOME_URL, wait_until="domcontentloaded", timeout=60000)
+    try:
+        page.wait_for_function(
+            "() => Boolean(document.title)",
+            timeout=SESSION_WARMUP_TIMEOUT_MS,
+        )
+    except PlaywrightTimeoutError:
+        status = response.status if response is not None else "indisponible"
+        print(f"Initialisation Premium Bandai : délai dépassé en attendant le titre "
+              f"de l’accueil (statut HTTP de navigation : {status})")
+        raise
     verifier_page_disponible(page)
     print("✅ Session Premium Bandai initialisée")
 

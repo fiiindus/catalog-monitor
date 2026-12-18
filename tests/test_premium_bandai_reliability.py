@@ -40,6 +40,22 @@ class ScannerReliabilityTests(unittest.TestCase):
             timeout=pb.SESSION_WARMUP_TIMEOUT_MS,
         )
 
+    def test_warmup_title_timeout_reports_navigation_status_without_retry(self):
+        for response, status in [(Mock(status=200), "200"), (Mock(status=503), "503"),
+                                 (None, "indisponible")]:
+            with self.subTest(status=status):
+                page = Mock()
+                page.goto.return_value = response
+                timeout = pb.PlaywrightTimeoutError("title wait")
+                page.wait_for_function.side_effect = timeout
+                with patch("builtins.print") as log, self.assertRaises(type(timeout)) as raised:
+                    pb.preparer_session(page)
+                self.assertIs(raised.exception, timeout)
+                self.assertIn(f"navigation : {status})", log.call_args.args[0])
+                page.goto.assert_called_once()
+                page.wait_for_function.assert_called_once()
+                page.title.assert_not_called()
+
     def test_session_warmup_rejects_site_error_page(self):
         page = Mock()
         page.title.return_value = 'PAGE NOT AVAILABLE｜PREMIUM BANDAI'
