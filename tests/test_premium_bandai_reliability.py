@@ -56,6 +56,19 @@ class ScannerReliabilityTests(unittest.TestCase):
                 page.wait_for_function.assert_called_once()
                 page.title.assert_not_called()
 
+    def test_home_forbidden_stops_scan_and_confirmation(self):
+        for operation in (lambda: pb.scan_avec_diagnostic({}),
+                          lambda: pb.confirmer_disponibilite(product())):
+            with self.subTest(operation=operation), patch.object(pb, "sync_playwright"), \
+                    patch.object(pb, "nouvelle_page") as new_page:
+                page = new_page.return_value
+                page.goto.return_value.status = 403
+                with self.assertRaisesRegex(pb.AccesRefuse, "403"):
+                    operation()
+                page.goto.assert_called_once_with(pb.HOME_URL, wait_until="domcontentloaded",
+                                                  timeout=60000)
+                page.wait_for_function.assert_not_called()
+
     def test_session_warmup_rejects_site_error_page(self):
         page = Mock()
         page.title.return_value = 'PAGE NOT AVAILABLE｜PREMIUM BANDAI'
