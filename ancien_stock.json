@@ -8902,14 +8902,14 @@
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st38",
             "language": "EN",
-            "status": "AVAILABLE",
-            "orderable": true,
+            "status": "COMING_SOON",
+            "orderable": false,
             "price": "19,90 €",
             "image": "https://static.wixstatic.com/media/c934d3_3fd3476597ff4504887fc88122091203~mv2.png/v1/fill/w_65,h_102,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_3fd3476597ff4504887fc88122091203~mv2.png",
             "category": "STARTER",
             "priority_target": "",
             "priority": 5,
-            "type_alerte": "PRODUIT ANNONCÉ MAINTENANT DISPONIBLE",
+            "type_alerte": "PRODUIT DÉSORMAIS ANNONCÉ",
             "boutique": "Royal TCG"
         },
         "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st37": {
@@ -9667,9 +9667,7 @@
             "image": "https://www.bcd-jeux.fr/96124-home_default/one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai.jpg",
             "category": "STARTER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "BCD Jeux"
+            "priority": 3
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html": {
             "name": "TCG One Piece : OP18 La Domination de Dieu Booster à l'unité FR",
@@ -9721,9 +9719,7 @@
             "image": "https://www.bcd-jeux.fr/96122-home_default/one-piece-starter-deck-st-38-fr-bandai.jpg",
             "category": "STARTER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "BCD Jeux"
+            "priority": 3
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/40603-one-piece-ts03-tin-pack-jaune-set-03-monkey-d-luffy-bandai-4582770066807.html": {
             "name": "One Piece : TS03 Tin Pack jaune Set 03 Monkey D.Luffy",
@@ -9996,9 +9992,7 @@
             "image": "https://www.bcd-jeux.fr/96123-home_default/one-piece-starter-deck-st-38-en-bandai.jpg",
             "category": "STARTER",
             "priority_target": "",
-            "priority": 5,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "BCD Jeux"
+            "priority": 5
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/41201-one-piece-starter-deck-st-37-the-desert-princess-and-the-pirates-en-bandai-0810199503882.html": {
             "name": "One Piece : Starter Deck ST-37 The Desert Princess and the Pirates EN",
@@ -10011,9 +10005,7 @@
             "image": "https://www.bcd-jeux.fr/96125-home_default/one-piece-starter-deck-st-37-the-desert-princess-and-the-pirates-en-bandai.jpg",
             "category": "STARTER",
             "priority_target": "",
-            "priority": 5,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "BCD Jeux"
+            "priority": 5
         }
     }
 }
