@@ -8902,14 +8902,14 @@
             "site": "Royal TCG",
             "link": "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st38",
             "language": "EN",
-            "status": "COMING_SOON",
-            "orderable": false,
+            "status": "AVAILABLE",
+            "orderable": true,
             "price": "19,90 €",
             "image": "https://static.wixstatic.com/media/c934d3_3fd3476597ff4504887fc88122091203~mv2.png/v1/fill/w_65,h_102,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/c934d3_3fd3476597ff4504887fc88122091203~mv2.png",
             "category": "STARTER",
             "priority_target": "",
             "priority": 5,
-            "type_alerte": "PRODUIT DÉSORMAIS ANNONCÉ",
+            "type_alerte": "PRODUIT ANNONCÉ MAINTENANT DISPONIBLE",
             "boutique": "Royal TCG"
         },
         "https://www.royaltcg.shop/product-page/one-piece-starter-deck-st37": {
