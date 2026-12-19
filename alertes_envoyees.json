@@ -1061,12 +1061,6 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
-  "https://www.parkage.com/fr/1142510": {
-    "fingerprint": "8c2dc827669a416e6697092f503a0348ffcc9fc2e653209b0958f6fecc6bd58d",
-    "name": "OP17-020 Shanks",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
   "https://www.parkage.com/fr/1147589": {
     "fingerprint": "7281a4d74bad77386e68bbbaa16deed624cf93e1ca33e98d87cfef3f2f8809a7",
     "name": "EB05-061 Nami",
@@ -1160,12 +1154,6 @@
   "https://www.parkage.com/fr/1151173": {
     "fingerprint": "0f5b1125be4d543751ee388132961db831f350159c9f182e1122155a5da4c918",
     "name": "OP18-060 Gunko",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.parkage.com/fr/1151174": {
-    "fingerprint": "26ef2239635ac8b26652f8789eaab40dc3b435e7ba0d8ea477293d16faf4ad3f",
-    "name": "OP18-079 Spandam",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
