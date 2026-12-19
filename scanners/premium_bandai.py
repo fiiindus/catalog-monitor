@@ -62,6 +62,10 @@ class PageIndisponible(ScanIncomplet):
     pass
 
 
+class AccesRefuse(PageIndisponible):
+    pass
+
+
 class PageMaintenance(PageIndisponible):
     pass
 
@@ -103,6 +107,8 @@ def preparer_session(page):
     """
     noter_requete()
     response = page.goto(HOME_URL, wait_until="domcontentloaded", timeout=60000)
+    if response is not None and response.status == 403:
+        raise AccesRefuse("Premium Bandai : accueil HTTP 403")
     try:
         page.wait_for_function(
             "() => Boolean(document.title)",
