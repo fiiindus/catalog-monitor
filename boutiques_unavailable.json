@@ -8,8 +8,5 @@
   },
   "Playin": {
     "error": "HTTP 403 : scan interrompu"
-  },
-  "UltraJeux": {
-    "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://www.ultrajeux.com/cat.php?cat=0&jeu=1031&page=1\nCall log:\n  - navigating to \"https://www.ultrajeux.com/cat.php?cat=0&jeu=1031&page=1\", waiting until \"networkidle\"\n"
   }
 }
