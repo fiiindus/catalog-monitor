@@ -11,9 +11,27 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
+  "https://oupi.eu/fr/case-scelle-de-display/7370-case-scellee-de-12-display-op-17-anglais-one-piece-card-game.html": {
+    "fingerprint": "241f180a09fbf58b969bdb9667dc99b0bd9bfc3eb8bc86f526a51e18fb4f87dd",
+    "name": "Case Scellée de 12 Display The World's Strongest Warriors OP-17 (Anglais) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://oupi.eu/fr/case-scelle-de-display/7892-case-scellee-de-12-display-op-18-francais-one-piece-card-game.html": {
-    "fingerprint": "958846366589675ff07c9148be64a0e3f2e033ed63706bd277e5695680fba513",
-    "name": "Case Scellée de 12 Display OP-18 (Français) - One Piece Card Game",
+    "fingerprint": "499e3870d8cf876398c2b8fd133e02259a1397da7f7da31b705fe44c7d7e5965",
+    "name": "Case Scellée de 12 Display La Domination de Dieu OP-18 (Français) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/case-scelle-de-display/7894-case-scellee-de-12-display-op-18-anglais-one-piece-card-game.html": {
+    "fingerprint": "eeca1e412977296379954f237d864b2bcdf09fa9d976c1d080ae4f0df5df31e3",
+    "name": "Case Scellée de 12 Display The Dominance of God OP-18 (Anglais) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/case-scelle-de-display/7899-case-scellee-de-12-display-op-19-anglais-one-piece-card-game.html": {
+    "fingerprint": "8d74c960a079193bc6dc1849217bce649b247be1f7acb6f3e953b35809a69280",
+    "name": "Case Scellée de 12 Display Come in, World OP-19 (Anglais) - One Piece Card Game",
     "status": "SOLD OUT",
     "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
   },
@@ -29,6 +47,18 @@
     "status": "SOLD OUT",
     "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
   },
+  "https://oupi.eu/fr/case-scelle-de-display/7907-case-scellee-de-12-display-eb-06-francais-one-piece-card-game.html": {
+    "fingerprint": "46646a42eb3994e7679961f043978b3d640c9aa5e30bfa707ab385d9027a8bee",
+    "name": "Case Scellée de 12 Display East Blue EB-06 (Français) - One Piece Card Game",
+    "status": "SOLD OUT",
+    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
+  },
+  "https://oupi.eu/fr/case-scelle-de-display/7909-case-scellee-de-12-display-eb-06-francais-one-piece-card-game.html": {
+    "fingerprint": "eea220f08af05d56eee9d969e81a7e5314aae60a7c8728276207f68177f707cb",
+    "name": "Case Scellée de 12 Display East Blue EB-06 (Anglais) - One Piece Card Game",
+    "status": "SOLD OUT",
+    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
+  },
   "https://oupi.eu/fr/case-scelle-de-display/8106-case-scellee-de-12-display-successeurs-op-13-francais-one-piece-card-game.html": {
     "fingerprint": "bc23fdacedcb27282ecfe7820c7a2006c981a8f5c9693daa3216cbc098260563",
     "name": "Case Scellée de 12 Display Successeurs OP-13 (Français) - One Piece Card Game",
@@ -41,23 +71,29 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
-  "https://oupi.eu/fr/collection-pack-speciaux-one-piece/8374-mini-case-monkeydluffy-v1-ts-03-francais-one-piece-card-game.html": {
-    "fingerprint": "4b380de2a5ca4ae5c35234653011085acaabad7294b714bd092303929a706336",
-    "name": "Mini Case Monkey.D.Luffy V.1 TS-03 (Français) - One Piece Card Game",
+  "https://oupi.eu/fr/collection-pack-speciaux-one-piece/8382-premium-card-collection-live-action-edition-vol2-baroque-works-anglais-one-piece-card-game.html": {
+    "fingerprint": "69435688d0f108fa142a409bb84b656808ecb2640d144faf294c284f08e839ec",
+    "name": "Premium Card Collection Live Action Edition Vol.2 Baroque Works (Anglais) - One Piece Card Game",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
-  "https://oupi.eu/fr/display-one-piece/6516-display-successeurs-op-13-boite-de-booster-francais-one-piece-card-game.html": {
-    "fingerprint": "55fce2ae6fab98d19131e95e73308cf151af86fc4f522b03df0d8110801c9c1d",
-    "name": "Display Successeurs OP-13 Boite de Booster (Français) - One Piece Card Game",
+  "https://oupi.eu/fr/collection-pack-speciaux-one-piece/8383-premium-card-collection-live-action-edition-vol2-straw-hat-crew-anglais-one-piece-card-game.html": {
+    "fingerprint": "af804972f4d937d55826a25a7eecde61b85e9102f1a0eac5d0a00174d2ab9577",
+    "name": "Premium Card Collection Live Action Edition Vol.2 Straw Hat Crew (Anglais) - One Piece Card Game",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/collection-pack-speciaux-one-piece/8514-illustration-box-vol10-ib-10-anglais-one-piece-card-game.html": {
+    "fingerprint": "d596175ba1dc67902d4ce6abce2a09c0839a6cdcd5611a43d1114855aac190d1",
+    "name": "Illustration Box Vol.10 - IB-10 (Anglais) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
   "https://oupi.eu/fr/display-one-piece/7891-display-op-18-boite-de-booster-francais-one-piece-card-game.html": {
-    "fingerprint": "5dd1c62640df3b922f4e75fe4185dd90482d1907679bcb39a0052dfce5c5e765",
+    "fingerprint": "74fb1abb24d4976d746b85f13631bc5f1e2c7bd40f41257da77c5e6506da25e6",
     "name": "Display La Domination de Dieu OP-18 Boite de Booster (Français) - One Piece Card Game",
-    "status": "SOLD OUT",
-    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
   },
   "https://oupi.eu/fr/display-one-piece/7893-display-op-18-boite-de-booster-anglais-one-piece-card-game.html": {
     "fingerprint": "d484c413bc79c81cfe3ac3ca0efd9b5294ab109a637ffdc5453c5c874f18e166",
@@ -65,11 +101,11 @@
     "status": "SOLD OUT",
     "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
   },
-  "https://oupi.eu/fr/display-one-piece/7901-display-heroine-edition-vol2-eb-05-boite-de-booster-francais-one-piece-card-game.html": {
-    "fingerprint": "503bff4b09126ef75ff839f9b37bc10b11ab15bfe4473871c803ab56e3c83458",
-    "name": "Display Heroine Edition Vol.2 EB-05 Boite de Booster (Français) - One Piece Card Game",
-    "status": "PREORDER",
-    "type": "NOUVELLE PRÉCOMMANDE"
+  "https://oupi.eu/fr/display-one-piece/7898-display-op-19-boite-de-booster-anglais-one-piece-card-game.html": {
+    "fingerprint": "6b4601eb255a80b60b1f372f9c7732724d70fd4e5dcd25eafd3a141a11295fdb",
+    "name": "Display Come in, World OP-19 Boite de Booster (Anglais) - One Piece Card Game",
+    "status": "SOLD OUT",
+    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
   },
   "https://oupi.eu/fr/display-one-piece/7903-display-heroine-edition-vol2-eb-05-boite-de-booster-anglais-one-piece-card-game.html": {
     "fingerprint": "3463d6f488d15b8937a72bd6c5b60ed86f19e948767b918aca5bc8473d02c679",
@@ -77,9 +113,39 @@
     "status": "SOLD OUT",
     "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
   },
+  "https://oupi.eu/fr/display-one-piece/7906-display-eb-06-boite-de-booster-francais-one-piece-card-game.html": {
+    "fingerprint": "e3694b0591ff5b0d5347353352dc8f375b6a7f7ebc1f56eeae6b667d83e44646",
+    "name": "Display East Blue EB-06 Boite de Booster (Français) - One Piece Card Game",
+    "status": "SOLD OUT",
+    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
+  },
+  "https://oupi.eu/fr/display-one-piece/7908-display-eb-06-boite-de-booster-anglais-one-piece-card-game.html": {
+    "fingerprint": "8da52f9d965c191ac041704fedc96599b39a77015051b8911302d1262398c5df",
+    "name": "Display East Blue EB-06 Boite de Booster (Anglais) - One Piece Card Game",
+    "status": "SOLD OUT",
+    "type": "DATE DE DISPONIBILITÉ MISE À JOUR"
+  },
+  "https://oupi.eu/fr/one-piece/7669-double-pack-set-vol11-dp-11-the-time-of-battle-anglais-one-piece-card-game.html": {
+    "fingerprint": "8550e676975a9ceb61d87a4d194164029ead86443c75c2c93a0e7170da185283",
+    "name": "Double Pack Set Vol.11 [DP-11] The Time of Battle (Anglais) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html": {
+    "fingerprint": "198ce0d0a6d45374356bc13396d2d1711dfde6e55f2523b4c60f6dc9b4a2b471",
+    "name": "Double Pack Set Vol.12 [DP-12] (Français) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://oupi.eu/fr/one-piece/8391-double-pack-set-vol13-dp-13-francais-one-piece-card-game.html": {
     "fingerprint": "1bc1212388c18638832338eb1cb5bfc7fcb24a520c2c0d6fe7fff4294de38450",
     "name": "Double Pack Set Vol.13 DP-13 (Français) - One Piece Card Game",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/one-piece/8392-double-pack-set-vol13-dp-13-anglais-one-piece-card-game.html": {
+    "fingerprint": "43d214732fea49c15bb046af828da6a3c1ce4099e62cebd9e122a78c75905005",
+    "name": "Double Pack Set Vol.13 DP-13 (Anglais) - One Piece Card Game",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
@@ -88,6 +154,30 @@
     "name": "Lot de decks Apprenez Ensemble avec carte Promo LD-01 (Français) - One Piece Card Game",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
+  },
+  "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html": {
+    "fingerprint": "dadacbb577add8795c34f2bba94fba0692891d40680a19a5d118d26d0b2f846c",
+    "name": "Starter Deck Baroque Works ST-38 (Anglais) - One Piece Card Game",
+    "status": "PREORDER",
+    "type": "NOUVELLE PRÉCOMMANDE"
+  },
+  "https://oupi.eu/fr/starter-deck-one-piece/8395-starter-deck-the-desert-princess-and-the-pirates-st-37-anglais-one-piece-card-game.html": {
+    "fingerprint": "c59b8c445bcccc09d97bca7204c009f1a01701f1016403ca39ab058d1dd9b8cc",
+    "name": "Starter Deck The Desert Princess and the Pirates ST-37 (Anglais) - One Piece Card Game",
+    "status": "PREORDER",
+    "type": "NOUVELLE PRÉCOMMANDE"
+  },
+  "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html": {
+    "fingerprint": "aa0d6277b56cda10bd4350a224d33c275390d2d60426feb276b2536bffd87ea3",
+    "name": "Baroque Works ST-38 Deck de Démarrage (Français) - One Piece Card Game",
+    "status": "PREORDER",
+    "type": "NOUVELLE PRÉCOMMANDE"
+  },
+  "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
+    "fingerprint": "5dc41e55d52e533d453baf37c3999edba8f3a6450272bbee3683ccadc59499d2",
+    "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
+    "status": "PREORDER",
+    "type": "NOUVELLE PRÉCOMMANDE"
   },
   "https://p-bandai.com/us/item/N2652497001": {
     "fingerprint": "a2942a4baa642e61803b856044e54280631187034881b10928170f04d0f3feb0",
