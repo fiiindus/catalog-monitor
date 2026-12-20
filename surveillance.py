@@ -250,6 +250,16 @@ alertes_disparitions, nouvel_etat_op17 = analyser_disparitions(
     nouveau_stock
 )
 alertes.extend(alertes_disparitions)
+# Le catalogue et les transitions restent journalisés même sans notification.
+alertes_bcd_autorisees = {
+    "NOUVEAU PRODUIT RÉFÉRENCÉ", "NOUVEAU PRODUIT DISPONIBLE",
+    "NOUVELLE PRÉCOMMANDE", "PRODUIT ANNONCÉ MAINTENANT DISPONIBLE",
+    "PRÉCOMMANDE MAINTENANT DISPONIBLE", "RETOUR EN STOCK",
+}
+alertes = [
+    alerte for alerte in alertes
+    if alerte.get("boutique") != "BCD Jeux" or alerte["type_alerte"] in alertes_bcd_autorisees
+]
 alertes.sort(
     key=lambda produit: produit.get("priority", 0),
     reverse=True

@@ -68,13 +68,25 @@ class BCDTests(unittest.TestCase):
         ), patch("time.sleep"), patch("notifier.send_discord") as discord, patch(
             "notifier.send_technical_alert"
         ) as technique:
-            for index, msg in enumerate(("Bientôt en précommande", "Précommande ouverte", "Précommande ouverte")):
+            observations = [
+                ("Bientôt en précommande", "COMING_SOON", None),
+                ("Précommande ouverte", "PREORDER", "NOUVELLE PRÉCOMMANDE"),
+                ("Bientôt en précommande", "COMING_SOON", None),
+                ("Rupture", "SOLD OUT", None),
+                ("En stock", "AVAILABLE", "RETOUR EN STOCK"),
+                ("En stock", "AVAILABLE", None),
+            ]
+            for msg, status, alerte in observations:
+                discord.reset_mock()
                 fiche.select_one("#product-availability").string = msg
                 with patch.object(bcd, "lire", side_effect=[catalogue, fiche]) as lire:
                     runpy.run_module("surveillance", run_name="__main__")
                 self.assertEqual(lire.call_count, 2)
-                self.assertEqual(discord.call_count, min(1, index))
+                if alerte:
+                    discord.assert_called_once()
+                    self.assertEqual([p["type_alerte"] for p in discord.call_args.args[0]], [alerte])
+                else:
+                    discord.assert_not_called()
                 produit = json.loads(Path("ancien_stock.json").read_text())["BCD Jeux"][url]
-                self.assertEqual(produit["status"], "PREORDER" if index else "COMING_SOON")
-            self.assertEqual(discord.call_args.args[0][0]["type_alerte"], "NOUVELLE PRÉCOMMANDE")
+                self.assertEqual(produit["status"], status)
             technique.assert_not_called()
