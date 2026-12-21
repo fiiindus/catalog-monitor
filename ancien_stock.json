@@ -4099,7 +4099,7 @@
         "https://www.parkage.com/fr/984713": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-049 Emporio.Ivankov",
-            "price": "90,00 €",
+            "price": "49,00 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984713",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/049p.jpg",
@@ -4224,9 +4224,7 @@
             "card_details": "Super Rare · OP-P · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1152415": {
             "site": "Parkage — Cartes à l’unité",
@@ -4239,9 +4237,7 @@
             "card_details": "Secret Rare · OP-P · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1152414": {
             "site": "Parkage — Cartes à l’unité",
@@ -4254,9 +4250,7 @@
             "card_details": "Super Rare · OP-P · Near mint",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 3,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "Parkage — Cartes à l’unité"
+            "priority": 3
         },
         "https://www.parkage.com/fr/1151237": {
             "site": "Parkage — Cartes à l’unité",
@@ -5600,7 +5594,7 @@
         "https://www.parkage.com/fr/1008717": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP03-013 Marco",
-            "price": "2,45 €",
+            "price": "1,25 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1008717",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op03/013.jpg",
@@ -5613,7 +5607,7 @@
         "https://www.parkage.com/fr/984756": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-085 Magellan",
-            "price": "1,90 €",
+            "price": "1,50 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984756",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/085.jpg",
@@ -5626,7 +5620,7 @@
         "https://www.parkage.com/fr/984715": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-051 Emporio.Ivankov",
-            "price": "1,00 €",
+            "price": "0,95 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984715",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/051.jpg",
@@ -5639,7 +5633,7 @@
         "https://www.parkage.com/fr/984697": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-036 Nami",
-            "price": "2,75 €",
+            "price": "2,50 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984697",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/036.jpg",
@@ -5652,7 +5646,7 @@
         "https://www.parkage.com/fr/984689": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-030 Kouzuki Oden",
-            "price": "1,00 €",
+            "price": "0,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984689",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/030.jpg",
@@ -5665,7 +5659,7 @@
         "https://www.parkage.com/fr/984666": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP02-013 Portgas.D.Ace",
-            "price": "3,00 €",
+            "price": "2,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/984666",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op02/013.jpg",
