@@ -3995,7 +3995,7 @@
         "https://www.parkage.com/fr/1122110": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST29-001 Monkey D. Luffy",
-            "price": "25,00 €",
+            "price": "12,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1122110",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st29/fr/001a.jpg",
@@ -4502,7 +4502,7 @@
         "https://www.parkage.com/fr/1122096": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST29-004 Sanji",
-            "price": "0,90 €",
+            "price": "0,40 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1122096",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st29/fr/004.jpg",
@@ -4528,7 +4528,7 @@
         "https://www.parkage.com/fr/1119807": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST29-014 Roronoa Zoro",
-            "price": "0,85 €",
+            "price": "0,60 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1119807",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st29/en/014.jpg",
@@ -4541,7 +4541,7 @@
         "https://www.parkage.com/fr/1119797": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST29-004 Sanji",
-            "price": "1,40 €",
+            "price": "0,60 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1119797",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st29/en/004.jpg",
@@ -5165,7 +5165,7 @@
         "https://www.parkage.com/fr/1107019": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST22-005 Oden Kozuki",
-            "price": "0,50 €",
+            "price": "0,45 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1107019",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st22/fr/005.jpg",
@@ -5178,7 +5178,7 @@
         "https://www.parkage.com/fr/1106985": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST22-005 Kouzuki Oden",
-            "price": "0,60 €",
+            "price": "0,40 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1106985",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st22/en/005.jpg",
@@ -5191,7 +5191,7 @@
         "https://www.parkage.com/fr/1106982": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST22-002 Izo",
-            "price": "2,90 €",
+            "price": "0,95 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1106982",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st22/en/002.jpg",
@@ -9968,19 +9968,6 @@
             "priority_target": "",
             "priority": 1
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html": {
-            "name": "One Piece : TS02 Tin Pack Set 02 Sabo",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html",
-            "language": "VF",
-            "status": "AVAILABLE",
-            "orderable": true,
-            "price": "49,90 €",
-            "image": "https://www.bcd-jeux.fr/78350-home_default/one-piece-ts02-tin-pack-set-02-sabo-bandai.jpg",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 1
-        },
         "https://www.bcd-jeux.fr/one-piece-tcg/40606-one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.html": {
             "name": "One Piece : TS03 Tin Pack vert foncé Set 03 Shanks",
             "site": "BCD Jeux",
@@ -9990,6 +9977,19 @@
             "orderable": true,
             "price": "69,90 €",
             "image": "https://www.bcd-jeux.fr/94737-home_default/one-piece-ts03-tin-pack-vert-fonce-set-03-shanks-bandai.jpg",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 1
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html": {
+            "name": "One Piece : TS02 Tin Pack Set 02 Sabo",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/34368-one-piece-ts02-tin-pack-set-02-sabo-bandai.html",
+            "language": "VF",
+            "status": "AVAILABLE",
+            "orderable": true,
+            "price": "49,90 €",
+            "image": "https://www.bcd-jeux.fr/78350-home_default/one-piece-ts02-tin-pack-set-02-sabo-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
@@ -10071,19 +10071,6 @@
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
-        },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41200-one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai-4582770079036.html": {
-            "name": "One Piece : Starter Deck ST-37 Les Pirates et la Princesse du Désert FR",
-            "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41200-one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai-4582770079036.html",
-            "language": "VF",
-            "status": "SOLD OUT",
-            "orderable": false,
-            "price": "19,90 €",
-            "image": "https://www.bcd-jeux.fr/96124-home_default/one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai.jpg",
-            "category": "STARTER",
-            "priority_target": "",
-            "priority": 3
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/32538-one-piece-starter-deck-st22-ace-et-newgate-bandai-4582769894619.html": {
             "name": "One Piece Starter Deck ST22 Ace et Newgate",
@@ -10199,6 +10186,19 @@
             "price": "5,90 €",
             "image": "https://www.bcd-jeux.fr/95278-home_default/tcg-one-piece-op18-the-dominance-of-god-booster-a-l-unite-en-bandai.jpg",
             "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
+        "https://www.bcd-jeux.fr/one-piece-tcg/41200-one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai-4582770079036.html": {
+            "name": "One Piece : Starter Deck ST-37 Les Pirates et la Princesse du Désert FR",
+            "site": "BCD Jeux",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41200-one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai-4582770079036.html",
+            "language": "VF",
+            "status": "SOLD OUT",
+            "orderable": false,
+            "price": "19,90 €",
+            "image": "https://www.bcd-jeux.fr/96124-home_default/one-piece-starter-deck-st-37-les-pirates-et-la-princesse-du-desert-fr-bandai.jpg",
+            "category": "STARTER",
             "priority_target": "",
             "priority": 3
         },
