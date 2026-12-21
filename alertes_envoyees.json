@@ -1277,6 +1277,24 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1152414": {
+    "fingerprint": "d736c2311ab301f98d6f00f3c51f083738e2e7afdfcc9198b72a46dc010c1976",
+    "name": "OP12-063 Vinsmoke Reiju",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152415": {
+    "fingerprint": "2f0defefbac29d6e50707c5c8b6240795a50745b34dbf94bf228c734c9ee525b",
+    "name": "OP12-118 Jewelry Bonney",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.parkage.com/fr/1152419": {
+    "fingerprint": "de6ea4d1f0e904b5e2af2272d40a06290aac649e282af9aecd757306e5219eab",
+    "name": "EB03-042 Koala",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.parkage.com/fr/1152449": {
     "fingerprint": "2064d3873761849fa85fd9f85cb0bfbaeaa870a8c00134edc2544634b2cc01d6",
     "name": "ST37-007 Monkey.D.Luffy",
