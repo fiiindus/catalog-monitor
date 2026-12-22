@@ -10005,9 +10005,7 @@
             "image": "https://www.bcd-jeux.fr/95281-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
-            "boutique": "BCD Jeux"
+            "priority": 1
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html": {
             "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Display (24)",
