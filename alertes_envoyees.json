@@ -809,9 +809,21 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
+  "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-810199503806.html": {
+    "fingerprint": "8055953c93eee936baed97c32ec9229af9fd321183b1854bcf611afc0c7924ff",
+    "name": "TCG One Piece : OP18 The Dominance of God Display 24 Boosters EN",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai-4582770067408.html": {
     "fingerprint": "d8de084f5caacd8c47c7c5f23f7ec118ffede1dc1f46f0b6eb81c5704fc766d1",
     "name": "TCG One Piece : OP18 La Domination de Dieu Booster à l'unité FR",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.bcd-jeux.fr/one-piece-tcg/41030-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai-810199506692.html": {
+    "fingerprint": "4734ee407193f23cc86b6744d725595c2ff0096db8ddcc734f2aa9287cfdb950",
+    "name": "TCG One Piece : OP18 The Dominance of God Booster Double Pack à l'unité EN",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },

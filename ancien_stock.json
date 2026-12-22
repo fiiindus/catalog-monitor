@@ -10020,10 +10020,10 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-0810199503790.html": {
+        "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-810199503806.html": {
             "name": "TCG One Piece : OP18 The Dominance of God Display 24 Boosters EN",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-0810199503790.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41025-tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai-810199503806.html",
             "language": "EN",
             "status": "AVAILABLE",
             "orderable": true,
@@ -10031,12 +10031,14 @@
             "image": "https://www.bcd-jeux.fr/95277-home_default/tcg-one-piece-op18-the-dominance-of-god-display-24-boosters-en-bandai.jpg",
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 8
+            "priority": 8,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "BCD Jeux"
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41030-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai.html": {
+        "https://www.bcd-jeux.fr/one-piece-tcg/41030-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai-810199506692.html": {
             "name": "TCG One Piece : OP18 The Dominance of God Booster Double Pack à l'unité EN",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41030-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41030-tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai-810199506692.html",
             "language": "EN",
             "status": "AVAILABLE",
             "orderable": true,
@@ -10044,7 +10046,9 @@
             "image": "https://www.bcd-jeux.fr/95283-home_default/tcg-one-piece-op18-the-dominance-of-god-booster-double-pack-a-l-unite-en-bandai.jpg",
             "category": "DOUBLE_PACK",
             "priority_target": "",
-            "priority": 6
+            "priority": 6,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "BCD Jeux"
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/34499-one-piece-op14-les-7-de-la-mer-d-azur-booster-double-pack-x-8-bandai.html": {
             "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Double Pack x 8",
@@ -10111,10 +10115,10 @@
             "priority_target": "",
             "priority": 6
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html": {
+        "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai-4582770067460.html": {
             "name": "TCG One Piece : OP18La Domination de Dieu Booster Double Pack à l'unité FR",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41032-tcg-one-piece-op18la-domination-de-dieu-booster-double-pack-a-l-unite-fr-bandai-4582770067460.html",
             "language": "VF",
             "status": "SOLD OUT",
             "orderable": false,
