@@ -2943,7 +2943,7 @@
             "site": "Parkage",
             "name": "One Piece Card Game Box - IB-07 : Illustration Box Vol.7",
             "price": "40,00 €",
-            "status": "STORE_ONLY",
+            "status": "SOLD OUT",
             "link": "https://www.parkage.com/fr/1120115-one-piece-card-game-box-ib-07-illustration-box-vol-7",
             "image": "https://embedded.parkage.com/files/img/thumbs/300x225/img/products/autres_tcg/one_piece/pack_speciaux/illustration_box_vol_7_01.jpg",
             "language": "VF",
@@ -6001,21 +6001,6 @@
             "priority_target": "",
             "priority": 5
         },
-        "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
-            "price": "19,99 €",
-            "status": "PREORDER",
-            "availability": "18 Décembre 2026",
-            "link": "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/25092-home_default/les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.jpg",
-            "language": "VF",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "STARTER",
-            "priority_target": "",
-            "priority": 3
-        },
         "https://oupi.eu/fr/starter-deck-one-piece/7804-monkeydluffy-deck-de-demarrage-st-31-anglais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Monkey.D.Luffy Deck de Démarrage ST-31 (Anglais) - One Piece Card Game",
@@ -6031,14 +6016,14 @@
             "priority_target": "",
             "priority": 5
         },
-        "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html": {
+        "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
             "site": "Oupi",
-            "name": "Baroque Works ST-38 Deck de Démarrage (Français) - One Piece Card Game",
+            "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
             "price": "19,99 €",
             "status": "PREORDER",
             "availability": "18 Décembre 2026",
-            "link": "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/25094-home_default/baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.jpg",
+            "link": "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/25092-home_default/les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.jpg",
             "language": "VF",
             "source": "catalogue",
             "notify_when_referenced": false,
@@ -6060,6 +6045,21 @@
             "category": "STARTER",
             "priority_target": "",
             "priority": 5
+        },
+        "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Baroque Works ST-38 Deck de Démarrage (Français) - One Piece Card Game",
+            "price": "19,99 €",
+            "status": "PREORDER",
+            "availability": "18 Décembre 2026",
+            "link": "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/25094-home_default/baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.jpg",
+            "language": "VF",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 3
         },
         "https://oupi.eu/fr/starter-deck-one-piece/7814-sabo-deck-de-demarrage-st-35-rougenoir-francais-one-piece-card-game.html": {
             "site": "Oupi",
@@ -9994,10 +9994,10 @@
             "priority_target": "",
             "priority": 1
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html": {
+        "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai-4582770067408.html": {
             "name": "TCG One Piece : OP18 La Domination de Dieu Booster à l'unité FR",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41028-tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai-4582770067408.html",
             "language": "VF",
             "status": "AVAILABLE",
             "orderable": true,
@@ -10005,7 +10005,9 @@
             "image": "https://www.bcd-jeux.fr/95281-home_default/tcg-one-piece-op18-la-domination-de-dieu-booster-a-l-unite-fr-bandai.jpg",
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1
+            "priority": 1,
+            "type_alerte": "NOUVEAU PRODUIT DISPONIBLE",
+            "boutique": "BCD Jeux"
         },
         "https://www.bcd-jeux.fr/one-piece-tcg/34298-one-piece-op14-les-7-de-la-mer-d-azur-booster-display-24-bandai-4582769923357.html": {
             "name": "One Piece : OP14 Les 7 de la mer d'Azur Booster Display (24)",
@@ -10085,10 +10087,10 @@
             "priority_target": "",
             "priority": 3
         },
-        "https://www.bcd-jeux.fr/one-piece-tcg/41027-tcg-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-bandai-0810199503806.html": {
+        "https://www.bcd-jeux.fr/one-piece-tcg/41027-tcg-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-bandai-4582770067415.html": {
             "name": "TCG One Piece : OP18 La Domination de Dieu Display 24 Boosters FR",
             "site": "BCD Jeux",
-            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41027-tcg-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-bandai-0810199503806.html",
+            "link": "https://www.bcd-jeux.fr/one-piece-tcg/41027-tcg-one-piece-op18-la-domination-de-dieu-display-24-boosters-fr-bandai-4582770067415.html",
             "language": "VF",
             "status": "SOLD OUT",
             "orderable": false,
