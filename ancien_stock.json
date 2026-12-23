@@ -6016,21 +6016,6 @@
             "priority_target": "",
             "priority": 5
         },
-        "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
-            "price": "19,99 €",
-            "status": "PREORDER",
-            "availability": "18 Décembre 2026",
-            "link": "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/25092-home_default/les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.jpg",
-            "language": "VF",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "STARTER",
-            "priority_target": "",
-            "priority": 3
-        },
         "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Starter Deck Baroque Works ST-38 (Anglais) - One Piece Card Game",
@@ -6045,21 +6030,6 @@
             "category": "STARTER",
             "priority_target": "",
             "priority": 5
-        },
-        "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Baroque Works ST-38 Deck de Démarrage (Français) - One Piece Card Game",
-            "price": "19,99 €",
-            "status": "PREORDER",
-            "availability": "18 Décembre 2026",
-            "link": "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/25094-home_default/baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.jpg",
-            "language": "VF",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "STARTER",
-            "priority_target": "",
-            "priority": 3
         },
         "https://oupi.eu/fr/starter-deck-one-piece/7814-sabo-deck-de-demarrage-st-35-rougenoir-francais-one-piece-card-game.html": {
             "site": "Oupi",
@@ -6376,6 +6346,21 @@
             "priority_target": "",
             "priority": 4
         },
+        "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
+            "price": "19,99 €",
+            "status": "PREORDER",
+            "availability": "18 Décembre 2026",
+            "link": "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/25092-home_default/les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.jpg",
+            "language": "VF",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://oupi.eu/fr/case-scelle-de-display/7902-case-scellee-de-12-display-heroine-edition-vol2-eb-05-francais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Case Scellée de 12 Display Heroine Edition Vol.2 EB-05 (Français) - One Piece Card Game",
@@ -6600,6 +6585,21 @@
             "category": "DISPLAY",
             "priority_target": "",
             "priority": 8
+        },
+        "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Baroque Works ST-38 Deck de Démarrage (Français) - One Piece Card Game",
+            "price": "19,99 €",
+            "status": "SOLD OUT",
+            "availability": "18 Décembre 2026",
+            "link": "https://oupi.eu/fr/starter-deck-one-piece/8396-baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/25094-home_default/baroque-works-st-38-deck-de-demarrage-francais-one-piece-card-game.jpg",
+            "language": "VF",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 3
         },
         "https://oupi.eu/fr/one-piece/8392-double-pack-set-vol13-dp-13-anglais-one-piece-card-game.html": {
             "site": "Oupi",
