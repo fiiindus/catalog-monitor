@@ -2872,9 +2872,7 @@
             "product_types": [],
             "category": "DISPLAY",
             "priority_target": "",
-            "priority": 6,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 6
         },
         "https://www.parkage.com/fr/1123139-one-piece-card-game-booster-pack-op-17-the-world-s-strongest-warriors": {
             "site": "Parkage",
@@ -2887,9 +2885,7 @@
             "product_types": [],
             "category": "OTHER",
             "priority_target": "",
-            "priority": 1,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Parkage"
+            "priority": 1
         },
         "https://www.parkage.com/fr/1152061-one-piece-card-game-starter-deck-st-36-yellow-eustass-captain-kid-damaged": {
             "site": "Parkage",
