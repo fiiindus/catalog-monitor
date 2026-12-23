@@ -6337,21 +6337,6 @@
             "priority_target": "",
             "priority": 2
         },
-        "https://oupi.eu/fr/display-one-piece/7891-display-op-18-boite-de-booster-francais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Display La Domination de Dieu OP-18 Boite de Booster (Français) - One Piece Card Game",
-            "price": "143,70 €",
-            "status": "AVAILABLE",
-            "availability": "",
-            "link": "https://oupi.eu/fr/display-one-piece/7891-display-op-18-boite-de-booster-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/24894-home_default/display-op-18-boite-de-booster-francais-one-piece-card-game.jpg",
-            "language": "VF",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "DISPLAY",
-            "priority_target": "",
-            "priority": 6
-        },
         "https://oupi.eu/fr/collection-pack-speciaux-one-piece/8515-illustration-box-vol09-ib-09-anglais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Illustration Box Vol.09 - IB-09 (Anglais) - One Piece Card Game",
@@ -7041,6 +7026,21 @@
             "category": "DISPLAY",
             "priority_target": "",
             "priority": 8
+        },
+        "https://oupi.eu/fr/display-one-piece/7891-display-op-18-boite-de-booster-francais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Display La Domination de Dieu OP-18 Boite de Booster (Français) - One Piece Card Game",
+            "price": "143,70 €",
+            "status": "SOLD OUT",
+            "availability": "",
+            "link": "https://oupi.eu/fr/display-one-piece/7891-display-op-18-boite-de-booster-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/24894-home_default/display-op-18-boite-de-booster-francais-one-piece-card-game.jpg",
+            "language": "VF",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "DISPLAY",
+            "priority_target": "",
+            "priority": 6
         },
         "https://oupi.eu/fr/starter-deck-one-piece/7811-roronoa-zoro-deck-de-demarrage-st-32-vert-francais-one-piece-card-game.html": {
             "site": "Oupi",
