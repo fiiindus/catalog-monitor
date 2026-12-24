@@ -3745,6 +3745,19 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1152460": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "ST37-001 Monkey.D.Luffy",
+            "price": "53,00 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1152460",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st37/en/001a.jpg",
+            "language": "EN",
+            "card_details": "Leader alternatif · ST37 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://www.parkage.com/fr/1152562": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST38-001 Mr 0(Crocodile)",
@@ -3783,19 +3796,6 @@
             "category": "OTHER",
             "priority_target": "",
             "priority": 1
-        },
-        "https://www.parkage.com/fr/1152460": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "ST37-001 Monkey.D.Luffy",
-            "price": "53,00 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1152460",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/st37/en/001a.jpg",
-            "language": "EN",
-            "card_details": "Leader alternatif · ST37 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 3
         },
         "https://www.parkage.com/fr/1151170": {
             "site": "Parkage — Cartes à l’unité",
@@ -3891,7 +3891,7 @@
         "https://www.parkage.com/fr/1134618": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-080 Marshall.D.Teach",
-            "price": "30,00 €",
+            "price": "17,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134618",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/080a.jpg",
@@ -3904,7 +3904,7 @@
         "https://www.parkage.com/fr/1134617": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-079 Yamato",
-            "price": "40,00 €",
+            "price": "35,00 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134617",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/079a.jpg",
@@ -3917,7 +3917,7 @@
         "https://www.parkage.com/fr/1134615": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-041 Buggy",
-            "price": "19,90 €",
+            "price": "14,50 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134615",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/041a.jpg",
@@ -3930,7 +3930,7 @@
         "https://www.parkage.com/fr/1134614": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-022 Monkey.D.Luffy",
-            "price": "45,00 €",
+            "price": "34,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134614",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/022a.jpg",
@@ -3943,7 +3943,7 @@
         "https://www.parkage.com/fr/1134613": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-001 Portgas.D.Ace",
-            "price": "38,00 €",
+            "price": "22,90 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134613",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/001a.jpg",
@@ -4294,7 +4294,7 @@
         "https://www.parkage.com/fr/1134581": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-108 Shiryu",
-            "price": "0,95 €",
+            "price": "0,35 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134581",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/108.jpg",
@@ -4307,7 +4307,7 @@
         "https://www.parkage.com/fr/1134538": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-065 Sakazuki",
-            "price": "0,95 €",
+            "price": "0,50 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134538",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/065.jpg",
@@ -4320,7 +4320,7 @@
         "https://www.parkage.com/fr/1134521": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-048 Buggy",
-            "price": "0,80 €",
+            "price": "0,35 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134521",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/048.jpg",
@@ -4333,7 +4333,7 @@
         "https://www.parkage.com/fr/1134505": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-032 Boa Hancock",
-            "price": "1,00 €",
+            "price": "0,45 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134505",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/032.jpg",
@@ -4346,7 +4346,7 @@
         "https://www.parkage.com/fr/1134499": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP16-026 Emporio.Ivankov",
-            "price": "0,50 €",
+            "price": "0,35 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1134499",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op16/en/026.jpg",
@@ -4359,7 +4359,7 @@
         "https://www.parkage.com/fr/1128557": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP15-118 Ener",
-            "price": "21,00 €",
+            "price": "15,00 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1128557",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op15/fr/118.jpg",
@@ -4372,7 +4372,7 @@
         "https://www.parkage.com/fr/1128353": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP15-118 Enel",
-            "price": "18,50 €",
+            "price": "12,00 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1128353",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op15/en/118.jpg",
@@ -4385,7 +4385,7 @@
         "https://www.parkage.com/fr/1128295": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP15-060 Enel",
-            "price": "1,00 €",
+            "price": "0,35 €",
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1128295",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op15/en/060.jpg",
