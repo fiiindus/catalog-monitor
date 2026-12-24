@@ -1,9 +1,12 @@
 {
   "Philibert": {
-    "error": "HTTP 429 : scan suspendu jusqu’à 1798137057 (Unix, délai local)",
-    "retry_at": 1798137057
+    "error": "HTTP 429 : scan suspendu jusqu’à 1798142454 (Unix, délai local)",
+    "retry_at": 1798142454
   },
   "Playin": {
     "error": "HTTP 403 : scan interrompu"
+  },
+  "Premium Bandai US": {
+    "error": "Premium Bandai : accueil HTTP 403"
   }
 }
