@@ -6265,21 +6265,6 @@
             "priority_target": "",
             "priority": 3
         },
-        "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Double Pack Set Vol.12 [DP-12] (Français) - One Piece Card Game",
-            "price": "19,99 €",
-            "status": "AVAILABLE",
-            "availability": "",
-            "link": "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html",
-            "image": "https://oupi.eu/23768-home_default/double-pack-set-vol12-dp-12-francais-one-piece-card-game.jpg",
-            "language": "VF",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "DOUBLE_PACK",
-            "priority_target": "",
-            "priority": 4
-        },
         "https://oupi.eu/fr/starter-deck-one-piece/8397-les-pirates-et-la-princesse-du-desert-st-37-deck-de-demarrage-francais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Les Pirates et la Princesse du Désert ST-37 Deck de Démarrage (Français) - One Piece Card Game",
@@ -6322,6 +6307,21 @@
             "source": "catalogue",
             "notify_when_referenced": false,
             "category": "CASE",
+            "priority_target": "",
+            "priority": 4
+        },
+        "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Double Pack Set Vol.12 [DP-12] (Français) - One Piece Card Game",
+            "price": "19,99 €",
+            "status": "AVAILABLE",
+            "availability": "",
+            "link": "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html",
+            "image": "https://oupi.eu/23768-home_default/double-pack-set-vol12-dp-12-francais-one-piece-card-game.jpg",
+            "language": "VF",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "DOUBLE_PACK",
             "priority_target": "",
             "priority": 4
         },
