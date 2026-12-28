@@ -1,7 +1,9 @@
 {
-  "degraded_notified": false,
-  "errors": [],
-  "last_attempt_at": "2026-12-28T11:57:57.175362+00:00",
+  "degraded_notified": true,
+  "errors": [
+    "AccesRefuse"
+  ],
+  "last_attempt_at": "2026-12-28T12:03:19.589505+00:00",
   "last_complete_at": "2026-12-28T11:57:57.175362+00:00",
   "stale_notified": false
 }
