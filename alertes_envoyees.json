@@ -1067,6 +1067,18 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
+  "https://www.parkage.com/fr/1134488": {
+    "fingerprint": "4e82b8855d5f31eb636d9ed77f4212e01c0b06b9e52de8a70e66f9bb6666071a",
+    "name": "OP16-015 Monkey.D.Luffy",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://www.parkage.com/fr/1134538": {
+    "fingerprint": "2d3f5403d5da50b97596fc9f4e7473ed30ecdb484efde2b1ea7ba88bd2456a1c",
+    "name": "OP16-065 Sakazuki",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
   "https://www.parkage.com/fr/1134769": {
     "fingerprint": "248129c8ec4b08f5a4938a321859714f0c926e90886661aeae6f672124d0ff00",
     "name": "OP16-001 Portgas D. Ace",
