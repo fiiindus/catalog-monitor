@@ -1,1 +1,9 @@
-{}
+{
+  "BCD Jeux": {
+    "confirmations": 1,
+    "count": 14,
+    "previous_count": 31,
+    "reason": "ChuteCatalogueSuspecte",
+    "signature": "1dba20922b2892f0c7a9c4ae24f439b1f99e82e100cab252ca0526360efec2ba"
+  }
+}
