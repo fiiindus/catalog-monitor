@@ -187,7 +187,11 @@ def disponibilite_normalisee(produit):
     ).strip().casefold()
 
 
-def comparer(nouveau):
+def identifiant_bcd(lien):
+    return urlparse(lien).path.rsplit("/", 1)[-1].split("-", 1)[0]
+
+
+def comparer(nouveau, statuts_bcd=None):
     config = charger_config()
 
     try:
@@ -229,6 +233,11 @@ def comparer(nouveau):
 
             if ancien_produit is None:
                 ancien_produit = ancien_index.get(normaliser_lien(lien))
+
+            if boutique == "BCD Jeux" and ancien_produit is None and statuts_bcd:
+                dernier_statut = statuts_bcd.get(identifiant_bcd(lien))
+                if dernier_statut is not None:
+                    ancien_produit = {"status": dernier_statut}
 
             nouveau_status = produit.get("status")
             alerte_referencement_forcee = (

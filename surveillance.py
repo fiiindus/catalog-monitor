@@ -244,7 +244,17 @@ confirmer_transitions(
 total = sum(len(produits) for produits in nouveau_stock.values())
 print(f"📦 Total : {total} produit(s) analysé(s)")
 
-alertes = comparer(nouveau_stock)
+# Garder le dernier état observé sans réintroduire les absents dans le catalogue.
+if "BCD Jeux" in nouveau_stock:
+    from comparateur import identifiant_bcd
+
+    fichier_bcd = "bcd_derniers_statuts.json"
+    statuts_bcd = charger_alertes_envoyees(fichier_bcd)
+    for lien, produit in stock_precedent.get("BCD Jeux", {}).items():
+        statuts_bcd[identifiant_bcd(lien)] = produit["status"]
+    alertes = comparer(nouveau_stock, statuts_bcd)
+else:
+    alertes = comparer(nouveau_stock)
 alertes_disparitions, nouvel_etat_op17 = analyser_disparitions(
     stock_precedent,
     nouveau_stock
@@ -306,6 +316,10 @@ if retablissements:
         f"{details}"
     )
 
+if "BCD Jeux" in nouveau_stock:
+    for lien, produit in nouveau_stock.get("BCD Jeux", {}).items():
+        statuts_bcd[identifiant_bcd(lien)] = produit["status"]
+    sauvegarder_alertes_envoyees(statuts_bcd, fichier_bcd)
 sauvegarder(nouveau_stock)
 sauvegarder_etat(nouvel_etat_op17)
 sauvegarder_pannes(nouvel_etat_pannes)

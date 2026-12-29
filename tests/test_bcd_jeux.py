@@ -77,6 +77,11 @@ class BCDTests(unittest.TestCase):
                 ("En stock", "AVAILABLE", None),
             ]
             for msg, status, alerte in observations:
+                if alerte == "RETOUR EN STOCK":
+                    # Catalogue réduit déjà accepté. La fiche revient avec un autre slug.
+                    Path("ancien_stock.json").write_text(json.dumps({"BCD Jeux": {}}))
+                    url = url.replace("-display", "-nouveau-display")
+                    catalogue.select_one("a")["href"] = url
                 discord.reset_mock()
                 fiche.select_one("#product-availability").string = msg
                 with patch.object(bcd, "lire", side_effect=[catalogue, fiche]) as lire:
