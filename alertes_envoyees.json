@@ -923,21 +923,9 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.parkage.com/fr/1108078": {
-    "fingerprint": "877eb9324dcd2027f8b04fd5c3f095769ee797af9e2f806ed3f1cf403f3aa2e4",
-    "name": "OP12-040 Kuzan",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
   "https://www.parkage.com/fr/1108079": {
     "fingerprint": "650b33cc2c21392f55fe2ce9475647b2abf9fdfa812f3dd7d497f57de8a87734",
     "name": "OP12-041 Sanji",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.parkage.com/fr/1108080": {
-    "fingerprint": "5fe24e0175b67644ea4478405ffdfcdb9f962dc07d149c05b74f6e4d0be2a08f",
-    "name": "OP12-061 Don Quijote Rosinante",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
