@@ -5952,21 +5952,6 @@
             "priority_target": "",
             "priority": 5
         },
-        "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html": {
-            "site": "Oupi",
-            "name": "Starter Deck Baroque Works ST-38 (Anglais) - One Piece Card Game",
-            "price": "19,99 €",
-            "status": "PREORDER",
-            "availability": "18 Décembre 2026",
-            "link": "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html",
-            "image": "https://oupi.eu/25088-home_default/starter-deck-baroque-works-st-38-anglais-one-piece-card-game.jpg",
-            "language": "EN",
-            "source": "catalogue",
-            "notify_when_referenced": false,
-            "category": "STARTER",
-            "priority_target": "",
-            "priority": 5
-        },
         "https://oupi.eu/fr/starter-deck-one-piece/7814-sabo-deck-de-demarrage-st-35-rougenoir-francais-one-piece-card-game.html": {
             "site": "Oupi",
             "name": "Sabo Deck de Démarrage ST-35 Rouge/Noir (Français) - One Piece Card Game",
@@ -6011,6 +5996,21 @@
             "category": "STARTER",
             "priority_target": "",
             "priority": 3
+        },
+        "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html": {
+            "site": "Oupi",
+            "name": "Starter Deck Baroque Works ST-38 (Anglais) - One Piece Card Game",
+            "price": "19,99 €",
+            "status": "PREORDER",
+            "availability": "18 Décembre 2026",
+            "link": "https://oupi.eu/fr/starter-deck-one-piece/8394-starter-deck-baroque-works-st-38-anglais-one-piece-card-game.html",
+            "image": "https://oupi.eu/25088-home_default/starter-deck-baroque-works-st-38-anglais-one-piece-card-game.jpg",
+            "language": "EN",
+            "source": "catalogue",
+            "notify_when_referenced": false,
+            "category": "STARTER",
+            "priority_target": "",
+            "priority": 5
         },
         "https://oupi.eu/fr/one-piece/7669-double-pack-set-vol11-dp-11-the-time-of-battle-anglais-one-piece-card-game.html": {
             "site": "Oupi",
