@@ -186,7 +186,8 @@ def confirmer_transitions(
                 )
                 continue
 
-            if statut_confirme not in STATUTS_CONFIRMES:
+            annonce_royal = nom == "Royal TCG" and statut_confirme == "COMING_SOON"
+            if statut_confirme not in STATUTS_CONFIRMES and not annonce_royal:
                 print(
                     f"ℹ️ {nom} : confirmation conditionnelle non concluante "
                     f"pour {produit.get('name', 'Produit inconnu')}"
