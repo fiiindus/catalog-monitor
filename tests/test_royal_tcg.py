@@ -52,6 +52,42 @@ class RoyalTests(unittest.TestCase):
                 self.assertEqual(data[royal.BASE + "/product-page/one-piece-starter-deck-st38"]["status"], "AVAILABLE")
             tech.assert_not_called()
 
+    def test_eb05_detail_blocks_open_listing_until_orderable(self):
+        from contextlib import chdir
+
+        slug = "one-piece-display-eb05-heroines-vol-2-us"
+        closed = FIXTURE.read_text().replace(royal.PEB01, slug).replace(
+            "Display PEB01 Avril 2027", "Display EB05 Heroines Vol 2 US"
+        )
+        for label, status, alert in [
+            ("Ajouter au panier", "AVAILABLE", "PRODUIT ANNONCÉ MAINTENANT DISPONIBLE"),
+            ("Précommander", "PREORDER", "NOUVELLE PRÉCOMMANDE"),
+        ]:
+            listing = closed.replace('aria-disabled="true">Bientot en précommande',
+                                     f'aria-disabled="false">{label}')
+            detail = ('<script type="application/ld+json">{"@type":"Product","name":"EB05",'
+                      '"offers":{}}</script><button data-hook="add-to-cart" ')
+            pending = detail + 'disabled aria-disabled="true">Bientôt en précommande</button>'
+            opened = detail + f'aria-disabled="false">{label}</button>'
+            with self.subTest(status=status), tempfile.TemporaryDirectory() as tmp, chdir(tmp), patch(
+                "boutiques.BOUTIQUES", [ROYAL]
+            ), patch("scanners.politesse.temporiser_demarrage"), patch("notifier.send_discord") as discord:
+                for pages, expected, sends in [
+                    ([closed], "COMING_SOON", 0), ([listing, pending], "COMING_SOON", 0),
+                    ([listing, opened], status, 1), ([listing], status, 1),
+                ]:
+                    with patch.object(royal, "charger", side_effect=[
+                        BeautifulSoup(html, "lxml") for html in pages
+                    ]) as fetch:
+                        runpy.run_module("surveillance", run_name="__main__")
+                    self.assertEqual(fetch.call_count, len(pages))
+                    product = json.loads(Path("ancien_stock.json").read_text())["Royal TCG"][
+                        royal.BASE + "/product-page/" + slug]
+                    self.assertEqual(product["status"], expected)
+                    self.assertEqual(product["orderable"], expected != "COMING_SOON")
+                    self.assertEqual(discord.call_count, sends)
+                self.assertEqual([p["type_alerte"] for p in discord.call_args.args[0]], [alert])
+
     def test_language_filters_and_accessories(self):
         self.assertEqual(royal.langue("Display OP19 français", "op19"), "VF")
         for name in ("Carte Musée Grévin scellée US", "Boitier acrylique Display FR",
