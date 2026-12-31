@@ -1697,15 +1697,39 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
+  "https://www.ultrajeux.com/produit-33535-ts03-tin-pack-monkey-d-luffy-v1-4582770066807.html": {
+    "fingerprint": "9cfeb323d261fd80352aa51a45afe681f8d7910f781e981e463c8609057ee2b4",
+    "name": "TS03 Tin Pack : Monkey D. Luffy V1",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.ultrajeux.com/produit-33536-mini-tin-one-piece-card-game-ts03-tin-pack-monkey-d-luffy-v2-4582770066807.html": {
     "fingerprint": "bf9e1192dc16170e7065b485fc7d63a1acba913a8b1407e30974af01b07715f3",
     "name": "One Piece Card Game - Mini-Tin - TS03 Tin Pack : Monkey D. Luffy V2",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
+  "https://www.ultrajeux.com/produit-33536-ts03-tin-pack-monkey-d-luffy-v2-4582770066807.html": {
+    "fingerprint": "fcdd4ee893f17e0f843774d2f73c351c7fbbb24f80b50181b1fe19d405f0f464",
+    "name": "TS03 Tin Pack : Monkey D. Luffy V2",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
   "https://www.ultrajeux.com/produit-33537-mini-tin-one-piece-card-game-ts03-tin-pack-shanks-v1-4582770066807.html": {
     "fingerprint": "026d6fde63261bf839ceb305023d778d15ea14e1c8d53e125266b6e672612f56",
     "name": "One Piece Card Game - Mini-Tin - TS03 Tin Pack : Shanks V1",
+    "status": "AVAILABLE",
+    "type": "RETOUR EN STOCK"
+  },
+  "https://www.ultrajeux.com/produit-33537-ts03-tin-pack-shanks-v1-4582770066807.html": {
+    "fingerprint": "5980442f2c0d3d32fcc47bcde6e211ed4c8d1f5cf8489b83778680dfd36ffd43",
+    "name": "TS03 Tin Pack : Shanks V1",
+    "status": "AVAILABLE",
+    "type": "NOUVEAU PRODUIT DISPONIBLE"
+  },
+  "https://www.ultrajeux.com/produit-33540-ts03-tin-pack-boa-hancock-v1-4582770066807.html": {
+    "fingerprint": "3b81b9112fb7b4c1867d7d1c87ea81cc6b617c971dc79dd2ed7278bd40c5e918",
+    "name": "TS03 Tin Pack : Boa Hancock V1",
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
