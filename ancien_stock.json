@@ -6256,9 +6256,7 @@
             "notify_when_referenced": false,
             "category": "CASE",
             "priority_target": "",
-            "priority": 4,
-            "type_alerte": "RETOUR EN STOCK",
-            "boutique": "Oupi"
+            "priority": 4
         },
         "https://oupi.eu/fr/one-piece/7913-double-pack-set-vol12-dp-12-francais-one-piece-card-game.html": {
             "site": "Oupi",
