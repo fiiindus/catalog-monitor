@@ -245,16 +245,26 @@ total = sum(len(produits) for produits in nouveau_stock.values())
 print(f"📦 Total : {total} produit(s) analysé(s)")
 
 # Garder le dernier état observé sans réintroduire les absents dans le catalogue.
-if "BCD Jeux" in nouveau_stock:
+memoires = {}
+arguments_comparaison = {}
+for boutique, fichier, argument in (
+    ("BCD Jeux", "bcd_derniers_statuts.json", "statuts_bcd"),
+    ("UltraJeux", "ultrajeux_derniers_statuts.json", "statuts_ultrajeux"),
+):
+    if boutique not in nouveau_stock:
+        continue
     from comparateur import identifiant_bcd
+    from identite_ultrajeux import identifiant_ultrajeux
 
-    fichier_bcd = "bcd_derniers_statuts.json"
-    statuts_bcd = charger_alertes_envoyees(fichier_bcd)
-    for lien, produit in stock_precedent.get("BCD Jeux", {}).items():
-        statuts_bcd[identifiant_bcd(lien)] = produit["status"]
-    alertes = comparer(nouveau_stock, statuts_bcd)
-else:
-    alertes = comparer(nouveau_stock)
+    identifiant = identifiant_bcd if boutique == "BCD Jeux" else identifiant_ultrajeux
+    statuts = charger_alertes_envoyees(fichier)
+    for lien, produit in stock_precedent.get(boutique, {}).items():
+        cle = identifiant(lien)
+        if cle:
+            statuts[cle] = produit["status"]
+    arguments_comparaison[argument] = statuts
+    memoires[boutique] = fichier, identifiant, statuts
+alertes = comparer(nouveau_stock, **arguments_comparaison)
 alertes_disparitions, nouvel_etat_op17 = analyser_disparitions(
     stock_precedent,
     nouveau_stock
@@ -316,10 +326,12 @@ if retablissements:
         f"{details}"
     )
 
-if "BCD Jeux" in nouveau_stock:
-    for lien, produit in nouveau_stock.get("BCD Jeux", {}).items():
-        statuts_bcd[identifiant_bcd(lien)] = produit["status"]
-    sauvegarder_alertes_envoyees(statuts_bcd, fichier_bcd)
+for boutique, (fichier, identifiant, statuts) in memoires.items():
+    for lien, produit in nouveau_stock[boutique].items():
+        cle = identifiant(lien)
+        if cle:
+            statuts[cle] = produit["status"]
+    sauvegarder_alertes_envoyees(statuts, fichier)
 sauvegarder(nouveau_stock)
 sauvegarder_etat(nouvel_etat_op17)
 sauvegarder_pannes(nouvel_etat_pannes)

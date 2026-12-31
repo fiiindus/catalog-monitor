@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 
+from identite_ultrajeux import identifiant_ultrajeux
 from integrite import normaliser_identite_lien
 
 
@@ -32,8 +33,13 @@ def sauvegarder_etat(etat, chemin=FICHIER_ALERTES_ENVOYEES):
     os.replace(temporaire, chemin)
 
 
+def cle_lien(lien):
+    identifiant = identifiant_ultrajeux(lien or "")
+    return "ultrajeux:" + identifiant if identifiant else normaliser_identite_lien(lien)
+
+
 def identite_alerte(alerte):
-    lien = normaliser_identite_lien(alerte.get("link", ""))
+    lien = cle_lien(alerte.get("link", ""))
     if lien:
         return lien
     return "nom:" + str(alerte.get("site", "")) + ":" + str(
@@ -41,9 +47,9 @@ def identite_alerte(alerte):
     )
 
 
-def empreinte_alerte(alerte):
+def empreinte_alerte(alerte, identite=None):
     donnees = {
-        "identity": identite_alerte(alerte),
+        "identity": identite or identite_alerte(alerte),
         "type": str(alerte.get("type_alerte", "")),
         "status": str(alerte.get("status", "")),
         "availability": str(alerte.get("availability", "")),
@@ -61,10 +67,20 @@ def filtrer_alertes(alertes, etat):
     resultat = []
     empreintes_du_passage = set()
 
+    anciens_liens_ultrajeux = {}
+    for lien in etat:
+        identifiant = identifiant_ultrajeux(lien)
+        if identifiant:
+            anciens_liens_ultrajeux.setdefault("ultrajeux:" + identifiant, []).append(lien)
+
     for alerte in alertes:
         identite = identite_alerte(alerte)
         empreinte = empreinte_alerte(alerte)
         deja_envoyee = etat.get(identite, {}).get("fingerprint") == empreinte
+
+        for lien in anciens_liens_ultrajeux.get(identite, []):
+            if etat[lien].get("fingerprint") == empreinte_alerte(alerte, lien):
+                deja_envoyee = True
 
         if deja_envoyee or empreinte in empreintes_du_passage:
             print(
@@ -83,7 +99,7 @@ def _statuts_courants(stock):
     statuts = {}
     for produits in stock.values():
         for lien, produit in produits.items():
-            statuts[normaliser_identite_lien(lien)] = produit.get("status")
+            statuts[cle_lien(lien)] = produit.get("status")
     return statuts
 
 
@@ -92,8 +108,8 @@ def mettre_a_jour_etat(etat, alertes_envoyees, stock):
     nouvel_etat = {
         identite: entree
         for identite, entree in etat.items()
-        if identite not in statuts
-        or statuts.get(identite) == entree.get("status")
+        if cle_lien(identite) not in statuts
+        or statuts.get(cle_lien(identite)) == entree.get("status")
     }
 
     for alerte in alertes_envoyees:

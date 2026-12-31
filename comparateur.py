@@ -2,6 +2,7 @@ import json
 import re
 from urllib.parse import urlparse
 
+from identite_ultrajeux import identifiant_ultrajeux
 from cible import CIBLE_PRIORITAIRE, est_cible_prioritaire
 
 
@@ -191,7 +192,7 @@ def identifiant_bcd(lien):
     return urlparse(lien).path.rsplit("/", 1)[-1].split("-", 1)[0]
 
 
-def comparer(nouveau, statuts_bcd=None):
+def comparer(nouveau, statuts_bcd=None, statuts_ultrajeux=None):
     config = charger_config()
 
     try:
@@ -236,6 +237,11 @@ def comparer(nouveau, statuts_bcd=None):
 
             if boutique == "BCD Jeux" and ancien_produit is None and statuts_bcd:
                 dernier_statut = statuts_bcd.get(identifiant_bcd(lien))
+                if dernier_statut is not None:
+                    ancien_produit = {"status": dernier_statut}
+
+            if boutique == "UltraJeux" and ancien_produit is None and statuts_ultrajeux:
+                dernier_statut = statuts_ultrajeux.get(identifiant_ultrajeux(lien))
                 if dernier_statut is not None:
                     ancien_produit = {"status": dernier_statut}
 
