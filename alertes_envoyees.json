@@ -1643,12 +1643,6 @@
     "status": "AVAILABLE",
     "type": "RETOUR EN STOCK"
   },
-  "https://www.ultrajeux.com/produit-32958-display-op17-les-guerriers-les-plus-puissants-au-monde-4582770058710.html": {
-    "fingerprint": "e2b0362bb32ceee8c2abc3781673cc34a6c0673200067c92342abc4ade55f71c",
-    "name": "Display OP17 - Les Guerriers les Plus Puissants au Monde",
-    "status": "REMOVED",
-    "type": "PRODUIT OP17 RETIRÉ DU CATALOGUE"
-  },
   "https://www.ultrajeux.com/produit-32958-display-op17-les-guerriers-les-plus-puissants-au-monde-4582770058833.html": {
     "fingerprint": "0702c2b50acbdcf3073b29c739c7af94e36e36f54233314feee5234e0bb6f429",
     "name": "Display OP17 - Les Guerriers les Plus Puissants au Monde",
@@ -1666,12 +1660,6 @@
     "name": "Double Pack - OP17 - Les Guerriers les Plus Puissants au Monde",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.ultrajeux.com/produit-32976-double-pack-op17-les-guerriers-les-plus-puissants-au-monde-en-francais-4582770058741.html": {
-    "fingerprint": "93b94d5790f564e31426d73302a0191d11b46b2ecee4dadb8a8a34783ed19978",
-    "name": "Double Pack - OP17 - Les Guerriers les Plus Puissants au Monde (En Français)",
-    "status": "REMOVED",
-    "type": "PRODUIT OP17 RETIRÉ DU CATALOGUE"
   },
   "https://www.ultrajeux.com/produit-32977-op17-the-world-s-strongest-warriors-0810199502014.html": {
     "fingerprint": "b7b3713ef8a8b4db61cd4412456e2c4c4babe133a39e63a45c7a3f485ae1a373",
@@ -1757,12 +1745,6 @@
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
   },
-  "https://www.ultrajeux.com/produit-33665-display-eb05-one-piece-heroines-edition-vol2-.html": {
-    "fingerprint": "25bc71137392d68ed33b7963a1dc12285dce50d99f0b84c3bcb033496d4e6f3e",
-    "name": "Display EB05 - One Piece Heroines Edition Vol.2",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
   "https://www.ultrajeux.com/produit-33667-eb05-one-piece-heroines-edition-vol2-0810199502779.html": {
     "fingerprint": "52556f855681b460d3362082d4d4cad468e6c537fed73e19a0c9f8a9688769e5",
     "name": "EB05 - One Piece Heroines Edition Vol.2",
@@ -1789,12 +1771,6 @@
   },
   "https://www.ultrajeux.com/produit-33734-op18-the-dominance-of-god-0810199503790.html": {
     "fingerprint": "fac2200e225648a17aef6e970a30cb4d86dea055b4da05222e1f0090a5c5e7a2",
-    "name": "OP18 - The Dominance of God",
-    "status": "AVAILABLE",
-    "type": "NOUVEAU PRODUIT DISPONIBLE"
-  },
-  "https://www.ultrajeux.com/produit-33735-op18-the-dominance-of-god-0810199506708.html": {
-    "fingerprint": "f9d45c8ed8ea47bc82e12d0715be2cd9f6b9d5365b93d39fe2db8cc2478967e2",
     "name": "OP18 - The Dominance of God",
     "status": "AVAILABLE",
     "type": "NOUVEAU PRODUIT DISPONIBLE"
