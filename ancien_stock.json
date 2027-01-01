@@ -3692,6 +3692,19 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1150275": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP18-011 Nefeltari Vivi",
+            "price": "1,30 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1150275",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op18/en/011.jpg",
+            "language": "EN",
+            "card_details": "Super Rare · OP18 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://www.parkage.com/fr/1152528": {
             "site": "Parkage — Cartes à l’unité",
             "name": "ST38-001 Mr.0(Crocodile)",
@@ -4154,19 +4167,6 @@
             "status": "AVAILABLE",
             "link": "https://www.parkage.com/fr/1150295",
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op18/en/031.jpg",
-            "language": "EN",
-            "card_details": "Super Rare · OP18 · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 3
-        },
-        "https://www.parkage.com/fr/1150275": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP18-011 Nefeltari Vivi",
-            "price": "1,30 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1150275",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op18/en/011.jpg",
             "language": "EN",
             "card_details": "Super Rare · OP18 · Near mint",
             "category": "OTHER",
