@@ -3731,6 +3731,19 @@
             "priority_target": "",
             "priority": 3
         },
+        "https://www.parkage.com/fr/1150385": {
+            "site": "Parkage — Cartes à l’unité",
+            "name": "OP18-119 Saint Shamrock",
+            "price": "17,90 €",
+            "status": "SOLD OUT",
+            "link": "https://www.parkage.com/fr/1150385",
+            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op18/en/119.jpg",
+            "language": "EN",
+            "card_details": "Secret Rare · OP18 · Near mint",
+            "category": "OTHER",
+            "priority_target": "",
+            "priority": 3
+        },
         "https://www.parkage.com/fr/1150406": {
             "site": "Parkage — Cartes à l’unité",
             "name": "OP18-022 Monkey.D.Luffy",
@@ -4039,19 +4052,6 @@
             "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/promo/gift_collection-one_piece_heroines/op12-063_p2.png",
             "language": "EN",
             "card_details": "Super Rare · OP-P · Near mint",
-            "category": "OTHER",
-            "priority_target": "",
-            "priority": 3
-        },
-        "https://www.parkage.com/fr/1150385": {
-            "site": "Parkage — Cartes à l’unité",
-            "name": "OP18-119 Saint Shamrock",
-            "price": "17,90 €",
-            "status": "AVAILABLE",
-            "link": "https://www.parkage.com/fr/1150385",
-            "image": "https://embedded.parkage.com/files/img/products/autres_tcg/one_piece/cu/op18/en/119.jpg",
-            "language": "EN",
-            "card_details": "Secret Rare · OP18 · Near mint",
             "category": "OTHER",
             "priority_target": "",
             "priority": 3
